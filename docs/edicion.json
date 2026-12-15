@@ -1,0 +1,573 @@
+{
+ "fecha": "2026-12-14",
+ "edicion": 1,
+ "generado": "2026-12-14T21:29:30-03:00",
+ "excluidas": {
+  "opinion": 10
+ },
+ "avisos": [
+  "El Mostrador no respondió",
+  "The Beautiful Mess no respondió",
+  "Mind the Product vino vacío",
+  "Fintech Business Weekly no respondió"
+ ],
+ "noticias": [
+  {
+   "id": "cl-empleo-conclave",
+   "seccion": "chile",
+   "titular": "Kast asume errores y anuncia medidas de empleo tras cónclave",
+   "resumen": "Kast comprometió un paquete contra el desempleo para la próxima semana. Quiroz, en la Comisión de Hacienda, dijo que habrá medidas adicionales esta semana y la siguiente; el INE situó la desocupación en 10%.",
+   "publicado": "2026-12-14T20:35:00-03:00",
+   "destacada": 1,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "Fijó el empleo como prioridad de cada ministerio y",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/14/kast-admite-errores-y-fija-cuatro-compromisos-para-los-ultimo-88-dias-de-su-primer-ano-de-gobierno.shtml"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "Chile Vamos pide subsidios laborales complementari",
+     "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/desempleo-chile-vamos-exige-subsidios-laborales-y-hacienda-evalua/2026-12-14/192259.html"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "En Cerro Castillo, ministros se abren a nuevas med",
+     "url": "https://www.ex-ante.cl/politica/squella-politica-ministros-plan-desempleo/"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "La Comisión de Hacienda declaró inadmisible un IFE",
+     "url": "https://www.cnnchile.com/pais/comision-de-hacienda-declaro-inadmisible-ife-propuesto-por-la-oposicion-ministro-quiroz-anticipo-medidas-para-enfrentar-desempleo/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "El ministro del Trabajo, Tomás Rau, asume responsa",
+     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/14/con-el-desempleo-en-10-y-su-cargo-en-duda-ministro-del-trabajo-rau-hace-autocritica-asumo-la-responsabilidad.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-bronces-mapocho",
+   "seccion": "chile",
+   "titular": "Seis plantas de Aguas Andinas siguen detenidas por Los Bronces",
+   "resumen": "Aguas Andinas mantiene detenidas seis plantas que captan del Mapocho y afirma que no las reabrirá hasta poder potabilizar el agua. Según la empresa, el manganeso en el río San Francisco llegó este lunes a 16,93 mg/l, frente a 0,74 mg/l antes del evento.",
+   "publicado": "2026-12-14T19:14:00-03:00",
+   "destacada": 2,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "Califica de innecesaria la alarma y mantiene el ab",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/14/aguas-andinas-acusa-preocupacion-innecesaria-e-irresponsable-por-los-bronces-y-calidad-del-agua.shtml"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "La Comisión de Medio Ambiente del Senado abordó la",
+     "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/una-grave-amenaza-comision-del-senado-aborda-descargas-de-los-bronces/2026-12-14/152145.html"
+    },
+    {
+     "medio": "24 Horas",
+     "nota": "Anglo American anunció un plan de cinco pilares, c",
+     "url": "https://www.24horas.cl/actualidad/nacional/anglo-american-refuerza-plan-de-contingencia-en-los-bronces-"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "El alcalde de Lo Barnechea dijo que el suministro ",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/14/alessandri-dice-que-suministro-de-agua-no-esta-garantizado-por-los-bronces-y-descargas-al-mapocho.shtml"
+    },
+    {
+     "medio": "24 Horas",
+     "nota": "El gerente general expuso en el Senado y descartó ",
+     "url": "https://www.24horas.cl/actualidad/nacional/aguas-andinas-seis-plantas-detenidas-manganeso-mapocho-descarta-riesgo"
+    }
+   ]
+  },
+  {
+   "id": "cl-salida-inmigrantes",
+   "seccion": "chile",
+   "titular": "Gobierno ingresa proyecto de salida voluntaria para inmigrantes irregulares",
+   "resumen": "El Ejecutivo ingresó este lunes a la Cámara, con discusión inmediata, un proyecto que facilita que inmigrantes en situación irregular dejen el país de forma voluntaria. La iniciativa comenzó su revisión en la Comisión de Seguridad.",
+   "publicado": "2026-12-14T20:04:04-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/gobierno-ingreso-proyecto-de-salida-voluntaria-para-inmigrantes/2026-12-14/200404.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-decreto-fentanilo",
+   "seccion": "chile",
+   "titular": "Senador Flores acusa atraso del decreto que activa la ley de fentanilo",
+   "resumen": "El senador DC Iván Flores dijo que el Gobierno dejó vencer el plazo legal para publicar el decreto que pone en ejecución la ley contra el tráfico de fentanilo y otras sustancias. Según el parlamentario, la normativa ya promulgada sigue sin aplicarse.",
+   "publicado": "2026-12-14T20:19:07-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/hagan-la-pega-senador-flores-arremetio-contra-gobierno-por-retraso-en/2026-12-14/201907.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-magallanes-argentina",
+   "seccion": "chile",
+   "titular": "Oficio revela que Argentina admitió un error sobre el estrecho de Magallanes",
+   "resumen": "Un oficio reservado del Gobierno a la Cámara dejó constancia de que Argentina reconoció un error al referirse a un eventual control conjunto del estrecho de Magallanes, según reveló El Mercurio. La Moneda respondió con ese documento a tres requerimientos de información.",
+   "publicado": "2026-12-14T15:32:46-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/relaciones-exteriores/argentina/oficio-del-gobierno-revelo-que-argentina-admitio-error-sobre-control-del/2026-12-14/153246.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-mesa-oposicion",
+   "seccion": "chile",
+   "titular": "Oposición anuncia mesa programática de empleo y economía",
+   "resumen": "Partidos de oposición acordaron formar una mesa sobre empleo y economía, tras un llamado de Michelle Bachelet y Gabriel Boric a ofrecer alternativas al Gobierno. Dirigentes confirmaron que la primera sesión será el próximo lunes, en una reunión en la sede del Partido Comunista.",
+   "publicado": "2026-12-14T14:45:17-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/politica/acogiendo-llamado-de-bachelet-y-boric-oposicion-anuncia-mesa/2026-12-14/144517.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-alcatraz-gendarmeria",
+   "seccion": "chile",
+   "titular": "Operación Alcatraz: 50 formalizados por corrupción en Gendarmería",
+   "resumen": "La Fiscalía Regional Metropolitana Occidente debía exponer este lunes medidas cautelares, incluida la prisión preventiva, en la Operación Alcatraz, con 50 personas formalizadas. La investigación detectó movimientos por $3.900 millones y 47 imputados enfrentan lavado de activos, según BioBioChile.",
+   "publicado": "2026-12-14T07:40:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/14/operacion-alcatraz-este-lunes-inicia-discusion-de-cautelares-por-corrupcion-que-sacude-a-gendarmeria.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-dolar",
+   "seccion": "chile",
+   "titular": "Dólar en Chile sube y toca un máximo de $1.033",
+   "resumen": "El tipo de cambio marcó un máximo de $1.033,35, unos $9,4 sobre el cierre previo, según la Bolsa Electrónica de Chile. A nivel global la divisa acumula siete semanas al alza, mientras el cobre a marzo bajó hasta US$5,38 la libra, según Capitaria.",
+   "publicado": "2026-12-14T10:52:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/14/dolar-a-nivel-global-marca-siete-semanas-seguidas-de-avances-y-en-chile-repunta-hacia-los-1-030.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-mirosevic-constitucion",
+   "seccion": "chile",
+   "titular": "Mirosevic mantiene el cronograma de la Comisión de Constitución",
+   "resumen": "El senador liberal y presidente de la Comisión de Constitución, Vlado Mirosevic, dijo que no acelerará la agenda de seguridad pese a la presión del Gobierno. Para la semana de Navidad mantendrá en tabla el proyecto que amplía el plazo de retención de migrantes.",
+   "publicado": "2026-12-14T14:05:01-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/pese-a-infame-embestida-del-gobierno-mirosevic-mantendra-cronograma/2026-12-14/140501.html"
+    }
+   ]
+  },
+  {
+   "id": "mu-g20-putin",
+   "seccion": "mundo",
+   "titular": "Putin niega en el G-20 que la guerra en Ucrania sea una invasión",
+   "resumen": "Putin negó en el G-20 en Florida que Ucrania haya sido invadida, según la BBC. Rusia confirmó altos el fuego del 24 al 26 de diciembre, de Año Nuevo y de Navidad ortodoxa, informó su Ministerio de Defensa.",
+   "publicado": "2026-12-14T19:15:43-03:00",
+   "destacada": 3,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BBC Mundo",
+     "nota": "",
+     "url": "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "El País América",
+     "nota": "Los líderes europeos rebaten la afirmación de Puti",
+     "url": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Detalla los tres periodos de alto el fuego y un po",
+     "url": "https://www.biobiochile.cl/noticias/internacional/europa/2026/12/14/rusia-confirma-que-habra-alto-al-fuego-en-ucrania-por-navidad-ano-nuevo-y-la-navidad-ortodoxa.shtml"
+    },
+    {
+     "medio": "El País América",
+     "nota": "Promete extender la tregua al 24 y 25 de diciembre",
+     "url": "https://elpais.com/internacional/2026-12-14/rusia-promete-extender-la-tregua-navidena-al-24-y-25-de-diciembre.html"
+    }
+   ]
+  },
+  {
+   "id": "mu-terremoto-china",
+   "seccion": "mundo",
+   "titular": "Terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+   "resumen": "El sismo de magnitud 5,8 tuvo epicentro en Huining, Gansu, y dejó al menos 61 muertos y 121 heridos, informó 24 Horas. La BBC señaló que se cree que decenas de personas quedaron atrapadas tras derrumbes.",
+   "publicado": "2026-12-14T07:42:52-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BBC Mundo",
+     "nota": "",
+     "url": "https://www.bbc.com/mundo/articles/cr894j8jv35eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "24 Horas",
+     "nota": "Cifra 121 heridos y ubica 59 muertes en Gansu y do",
+     "url": "https://www.24horas.cl/internacional/noticias/terremoto-china-muertos"
+    }
+   ]
+  },
+  {
+   "id": "mu-indulto-venezuela",
+   "seccion": "mundo",
+   "titular": "Delcy Rodríguez anuncia indulto para más de mil personas en Venezuela",
+   "resumen": "La presidenta encargada dijo que firmó un indulto para más de 1.000 personas procesadas o condenadas por hechos que vinculó a violencia y desestabilización política. Precisó que más de 300 estaban privadas de libertad, según BioBioChile.",
+   "publicado": "2026-12-14T20:48:34-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "Lo definió como el indulto más grande de la histor",
+     "url": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Precisa que más de 300 estaban privadas de liberta",
+     "url": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/14/delcy-rodriguez-indulta-a-mas-de-1-000-personas-vinculadas-al-conflicto-politico-en-venezuela.shtml"
+    }
+   ]
+  },
+  {
+   "id": "tc-openai-skydive",
+   "seccion": "tecnologia",
+   "titular": "OpenAI lanza Skydive, control de computador por voz en ChatGPT",
+   "resumen": "OpenAI comenzó a desplegar en la app de macOS una función que, según la empresa, opera el computador con el modelo GPT-6.1 Terra y en menos tiempo que una persona. Xataka reportó que, por ahora, no está disponible en Europa.",
+   "publicado": "2026-12-14T20:26:46-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+     "medio": "TechCrunch",
+     "nota": "Describe el control por voz sobre el computador.",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+     "medio": "Xataka",
+     "nota": "Señala que, de momento, no llega a Europa.",
+     "url": "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa"
+    },
+    {
+     "medio": "OpenAI",
+     "nota": "Anuncio oficial.",
+     "url": "https://openai.com/index/meet-skydive/"
+    }
+   ]
+  },
+  {
+   "id": "tc-gemini-agente",
+   "seccion": "tecnologia",
+   "titular": "Google rediseña Gemini como agente y lo abre en cuatro países",
+   "resumen": "Google lanzó un agente de Gemini con un formato más cercano a productos como Muse, de Meta, según The Verge. TechCrunch informó que está disponible en Estados Unidos, Canadá, Australia y Corea del Sur.",
+   "publicado": "2026-12-14T14:00:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+    },
+    {
+     "medio": "TechCrunch",
+     "nota": "Precisa los cuatro países de disponibilidad inicia",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+     "medio": "Google",
+     "nota": "Página oficial del agente.",
+     "url": "https://gemini.google/overview/agent/"
+    }
+   ]
+  },
+  {
+   "id": "tc-apple-siri",
+   "seccion": "tecnologia",
+   "titular": "Apple publica iOS 27.3 y aplaza dos funciones de Siri en el reloj",
+   "resumen": "iOS 27.3 amplía Siri con IA y trae cambios en Safari, Salud y Apple TV, según The Verge. La compañía dijo que Siri Recap y Live Rewind, pensadas para el Apple Watch Series 12 y el Ultra 4, no saldrán en esta actualización.",
+   "publicado": "2026-12-14T16:32:28-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "Detalla la ampliación de Siri en iOS 27.3.",
+     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+    },
+    {
+     "medio": "The Verge",
+     "nota": "Apple aplaza Siri Recap y Live Rewind para seguir ",
+     "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+    },
+    {
+     "medio": "TechCrunch",
+     "nota": "Confirma que esas funciones no van en la última ac",
+     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+    }
+   ]
+  },
+  {
+   "id": "tc-microsoft-365",
+   "seccion": "tecnologia",
+   "titular": "Microsoft investiga una nueva caída de Microsoft 365 en Europa",
+   "resumen": "La compañía informó una degradación que afecta a Teams, SharePoint, OneDrive y otros servicios, con la mayoría de los reportes en Europa, según TechCrunch. Xataka situó el fallo en el enrutamiento de Azure Front Door en Europa occidental.",
+   "publicado": "2026-12-14T14:49:03-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+    },
+    {
+     "medio": "Xataka",
+     "nota": "Ubica el fallo en Azure Front Door en Europa occid",
+     "url": "https://www.xataka.com/servicios/microsoft-365-vuelve-a-estar-caido-fallo-azure-se-lleva-delante-servicio-europa"
+    },
+    {
+     "medio": "Microsoft",
+     "nota": "Página de estado del incidente.",
+     "url": "https://status.cloud.microsoft/#2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "tc-meta-caida",
+   "seccion": "tecnologia",
+   "titular": "Una falla técnica interrumpe WhatsApp, Instagram y Facebook",
+   "resumen": "Meta dijo a la BBC que un problema técnico interrumpió servicios en la madrugada y que ya fue resuelto, sin precisar la causa. Downdetector acumuló más de 30.000 reportes; en Chile los avisos partieron poco después de las 02:00, según BioBioChile.",
+   "publicado": "2026-12-14T08:11:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/14/falla-de-meta-apago-whatsapp-instagram-y-facebook-en-la-madrugada-volvio-pero-sigue-sin-explicacion.shtml"
+    }
+   ]
+  },
+  {
+   "id": "tc-kodiak-ikea",
+   "seccion": "tecnologia",
+   "titular": "Kodiak inicia fletes autónomos diarios para Ikea en Texas",
+   "resumen": "Kodiak AI retiró al conductor de seguridad en camiones de carga entre Dallas y Houston, con operación diaria para Ikea desde el 5 de diciembre, según The Verge. La empresa citó cuatro años de pruebas, 800.000 millas y cerca de 1.400 cargas supervisadas.",
+   "publicado": "2026-12-14T20:13:28-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+    },
+    {
+     "medio": "TechCrunch",
+     "nota": "Confirma la operación comercial sin conductor en a",
+     "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+    }
+   ]
+  },
+  {
+   "id": "prod-agentes-proactivos",
+   "seccion": "producto",
+   "titular": "Guía para diseñar agentes de IA que inician trabajo solos",
+   "resumen": "Rohan Varma, primer product manager de Cursor y ex OpenAI Codex, explica qué hace que un agente empiece tareas por su cuenta, cómo gana confianza y cómo diseñarlo como un colega. El texto es una guía publicada en The Product Compass.",
+   "publicado": "2026-12-08T10:56:53-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "The Product Compass",
+     "nota": "",
+     "url": "https://www.productcompass.pm/p/proactive-ai-agents"
+    }
+   ]
+  },
+  {
+   "id": "prod-gamma-creadores",
+   "seccion": "producto",
+   "titular": "Gamma atribuye un tercio de sus registros a creadores",
+   "resumen": "Growth Unhinged detalla el programa de creadores con el que Gamma pasó de US$0 a US$100 millones de ingreso recurrente anual. Según el texto, los creadores aportaron uno de cada tres registros nuevos.",
+   "publicado": "2026-12-09T08:50:00-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Growth Unhinged",
+     "nota": "",
+     "url": "https://www.growthunhinged.com/p/gamma-creator-playbook"
+    }
+   ]
+  },
+  {
+   "id": "prod-patton-ia",
+   "seccion": "producto",
+   "titular": "Jeff Patton distingue qué no cambia en producto con la IA",
+   "resumen": "En una conversación de 77 minutos en el newsletter de Lenny Rachitsky, Jeff Patton plantea dejar la plantilla de user stories y describe dos prácticas de los equipos de producto que considera sólidas. El episodio también aborda el llamado dancing bearware.",
+   "publicado": "2026-12-13T10:31:59-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Lenny's Newsletter",
+     "nota": "",
+     "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what"
+    }
+   ]
+  },
+  {
+   "id": "prod-astra-metaview",
+   "seccion": "producto",
+   "titular": "Reseña de GPT-6.3 Astra y adopción de IA en Metaview",
+   "resumen": "El podcast How I AI, de la red de Lenny Rachitsky, revisa GPT-6.3 Astra y cuenta cómo Metaview llegó a 90% de adopción de IA en la empresa. Una reseña previa del mismo autor describe Codex Persistent Mode y el uso de subagentes.",
+   "publicado": "2026-12-14T13:01:57-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Lenny's Newsletter",
+     "nota": "Incluye también el caso de adopción en Metaview.",
+     "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how"
+    },
+    {
+     "medio": "Lenny's Newsletter",
+     "nota": "Reseña práctica previa de GPT-6.3 Astra, con Codex",
+     "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+    }
+   ]
+  },
+  {
+   "id": "ft-cmf-apps-credito",
+   "seccion": "fintech",
+   "titular": "CMF denuncia 12 apps de crédito por presunta estafa y usura",
+   "resumen": "La Comisión para el Mercado Financiero presentó una denuncia penal contra responsables de 12 aplicaciones que ofrecerían créditos sin estar reguladas, según Chócale. También alertó sobre banripleyasesorias.com y Efe Créditos, que exigirían pagos anticipados sin entregar el préstamo.",
+   "publicado": "2026-12-12T11:54:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "",
+     "url": "https://chocale.cl/2026/12/cmf-alerto-y-denuncio-a-entidades-que-ofrecen-creditos-online-por-presuntos-delitos-de-estafa-usura-y-extorsion/"
+    }
+   ]
+  },
+  {
+   "id": "ft-redsys-ciberataque",
+   "seccion": "fintech",
+   "titular": "Redsys confirma un ciberataque que afectaría a 500.000 tarjetas",
+   "resumen": "La plataforma de pagos, propiedad de entidades financieras en España, reconoció un ataque durante el Cyber Monday sobre cerca de medio millón de tarjetas, según El País y Xataka. Redsys descartó efectos en pagos presenciales y en operaciones con Bizum.",
+   "publicado": "2026-12-14T18:30:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html"
+    },
+    {
+     "medio": "Xataka",
+     "nota": "Cifra unas 500.000 tarjetas potencialmente afectad",
+     "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana"
+    }
+   ]
+  },
+  {
+   "id": "ft-plaid-ipo",
+   "seccion": "fintech",
+   "titular": "Plaid evalúa salir a bolsa a inicios de 2027",
+   "resumen": "La fintech de finanzas abiertas apunta a una oferta pública inicial a comienzos de 2027, con una valoración cercana a US$15.000 millones, según el Wall Street Journal, reportó Finextra.",
+   "publicado": "2026-12-14T16:44:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/newsarticle/48897/plaid-eyes-early-2027-ipo---wsj?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  },
+  {
+   "id": "ft-epi-fido",
+   "seccion": "fintech",
+   "titular": "EPI se suma a FIDO para estándares de pagos con agentes",
+   "resumen": "La European Payments Initiative anunció que ingresó a la FIDO Alliance como miembro patrocinador. El objetivo declarado es ayudar a desarrollar estándares seguros de pago para el comercio con agentes de inteligencia artificial.",
+   "publicado": "2026-12-14T14:50:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/pressarticle/111962/epi-joins-fido-alliance-to-help-develop-secure-payment-standards-for-agentic-commerce?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  },
+  {
+   "id": "ft-desgravamen-consumo",
+   "seccion": "fintech",
+   "titular": "Regular el desgravamen de consumo no es copiar el modelo hipotecario",
+   "resumen": "Un texto de Ex-Ante argumenta que la regulación de los seguros de desgravamen en créditos de consumo no se resuelve copiando el modelo hipotecario. Plantea que bajar el precio visible de la póliza puede encarecer el crédito o excluir deudores.",
+   "publicado": "2026-12-14T10:30:39-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Ex-Ante",
+     "nota": "",
+     "url": "https://www.ex-ante.cl/afteroffice/seguros-desgravamen-consumo-hipoteca/"
+    }
+   ]
+  }
+ ]
+}
