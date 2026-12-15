@@ -1,0 +1,489 @@
+{
+ "fecha": "2026-12-15",
+ "edicion": 2,
+ "generado": "2026-12-15T08:59:42-03:00",
+ "excluidas": {
+  "opinion": 12
+ },
+ "avisos": [],
+ "noticias": [
+  {
+   "id": "cl-ife-cesantes",
+   "seccion": "chile",
+   "titular": "Cámara aprueba IFE para cesantes y el Gobierno reserva constitucionalidad",
+   "resumen": "La Cámara aprobó dos indicaciones al reajuste del sector público que obligarían a pagar un IFE a personas con meses sin trabajo. El ministro de Hacienda, Jorge Quiroz, hizo reserva de constitucionalidad y advirtió que podría recurrir al Tribunal Constitucional.",
+   "publicado": "2026-12-15T00:04:11-03:00",
+   "destacada": 1,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/camara-aprobo-ife-para-cesantes-y-gobierno-hizo-reserva-de/2026-12-15/000411.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Detalla dos indicaciones: IFE laboral (85 a favor,",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/14/camara-aprueba-dos-ife-en-medio-de-quiebre-oficialista-y-quiroz-advierte-que-podria-recurrir-al-tc.shtml"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "Informa que el reajuste de 4,6% en dos tramos se a",
+     "url": "https://www.cnnchile.com/pais/camara-aprueba-reajuste-del-sector-publico-con-indicacion-que-crea-un-ife-para-cesantes-gobierno-anuncia-reserva-de-constitucionalidad/"
+    }
+   ]
+  },
+  {
+   "id": "cl-kast-desilusion",
+   "seccion": "chile",
+   "titular": "Kast admite que muchos chilenos están cansados y desilusionados",
+   "resumen": "A un año de su triunfo en segunda vuelta, el Presidente José Antonio Kast dijo que ve el descontento en las encuestas y en la calle. Afirmó que 2026 fue más difícil de lo previsto y que asume errores de su administración.",
+   "publicado": "2026-12-15T07:22:00-03:00",
+   "destacada": 2,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/presidente-kast-se-que-muchos-chilenos-estan-cansados-y-desilusionados/2026-12-14/214435.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/15/la-autocritica-de-kast-a-un-ano-de-su-triunfo-se-que-muchos-chilenos-estan-cansados-desilusionados.shtml"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "Agrega cuatro compromisos hacia el 11 de marzo de ",
+     "url": "https://www.cnnchile.com/pais/se-que-hay-muchos-chilenos-desilusionados-presidente-kast-reconoce-descontento-ciudadano-pero-recuerda-que-anticipo-un-ano-muy-duro/"
+    }
+   ]
+  },
+  {
+   "id": "cl-proyecto-derecha-2030",
+   "seccion": "chile",
+   "titular": "La Moneda impulsa un proyecto político común de la derecha hacia 2030",
+   "resumen": "El ministro Gonzalo Arenas promueve principios, metas y compromisos compartidos entre los partidos de derecha del oficialismo, para proyectar al sector más allá del gobierno de José Antonio Kast. La iniciativa surge en medio de reparos.",
+   "publicado": "2026-12-15T08:17:21-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/gobierno/en-medio-de-reparos-la-moneda-promueve-proyecto-politico-comun-de-la/2026-12-15/081721.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-migracion-senado",
+   "seccion": "chile",
+   "titular": "Núñez citará al Senado el miércoles por el proyecto de detención migratoria",
+   "resumen": "La presidenta del Senado, Paulina Núñez, anunció una sesión especial para pronunciarse sobre la insistencia del Gobierno en ampliar el plazo de detención de migrantes en situación irregular. Dijo que la votación se hará aunque no concurra el senador Mirosevic.",
+   "publicado": "2026-12-14T23:57:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "CNN Chile",
+     "nota": "",
+     "url": "https://www.cnnchile.com/lodijeronencnn/si-es-sin-mirosevic-va-a-ser-sin-mirosevic-senadora-nunez-anuncia-sesion-especial-para-este-miercoles-por-reforma-migratoria/"
+    }
+   ]
+  },
+  {
+   "id": "cl-comision-rebajas-penas",
+   "seccion": "chile",
+   "titular": "Cámara crea comisión investigadora por rebajas de penas tras acusación fallida",
+   "resumen": "La Cámara aprobó una comisión especial para revisar rebajas y beneficios penitenciarios otorgados desde el 11 de marzo de 2026, tras fracasar la acusación constitucional contra el ministro de Justicia, Fernando Rabat. El diputado Manouchehri anticipó citaciones a asesores de La Moneda.",
+   "publicado": "2026-12-15T07:42:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/15/tras-fallida-ac-contra-rabat-camara-aprueba-comision-especial-investigadora-por-rebajas-de-penas.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-castro-caso-firmas",
+   "seccion": "chile",
+   "titular": "Senador Castro deja la jefatura del comité tras el Caso Firmas",
+   "resumen": "El senador socialista Juan Luis Castro dejó la jefatura del comité del Socialismo Democrático, que reúne al PS, al PPD y al Partido Liberal. Lo informó en una carta a Ricardo Celis, en medio de la controversia por el Caso Firmas.",
+   "publicado": "2026-12-14T23:32:05-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/tras-caso-firmas-senador-castro-dejo-jefatura-del-comite-del-socialismo/2026-12-14/233205.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-latam-sistemas",
+   "seccion": "chile",
+   "titular": "Fallas en los sistemas de Latam complican embarques y servicios digitales",
+   "resumen": "Pasajeros en Chile, Perú, Colombia y Brasil reportaron intermitencias que impidieron gestionar vuelos y completar el embarque en línea. La compañía pidió llegar con más anticipación a los mostradores y dijo que trabaja para restablecer sus canales.",
+   "publicado": "2026-12-15T01:25:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/15/fallas-en-sistemas-digitales-de-latam-airlines-complican-gestion-de-servicios-a-pasajeros.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-pdi-megaoperativo",
+   "seccion": "chile",
+   "titular": "Operativo de la PDI deja 14 detenidos y desarticula banda criminal",
+   "resumen": "Más de 500 funcionarios de la PDI realizaron cerca de 80 allanamientos en la Región Metropolitana y otras zonas. El operativo apuntó a una organización de tráfico de drogas y control territorial vinculada al crimen de un carabinero.",
+   "publicado": "2026-12-15T07:16:55-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/policial/crimen-organizado/megaoperativo-con-80-allanamientos-dejo-14-detenidos-y-desarticulo-banda/2026-12-15/071655.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-llacolen-chamorro",
+   "seccion": "chile",
+   "titular": "CDE pide prisión preventiva para el alcalde de Coronel en caso Llacolén",
+   "resumen": "El Consejo de Defensa del Estado se sumó a la Fiscalía y pidió prisión preventiva para el alcalde Boris Chamorro y su exjefe jurídico por la presunta condonación de $1.200 millones en patentes. Las defensas rechazaron las cautelares.",
+   "publicado": "2026-12-15T07:35:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/15/caso-embotelladora-llacolen-cde-pide-prision-preventiva-para-boris-chamorro-y-defensas-se-oponen.shtml"
+    }
+   ]
+  },
+  {
+   "id": "mu-venezuela-indulto",
+   "seccion": "mundo",
+   "titular": "Delcy Rodríguez indulta a más de mil personas y liberan presos en Caracas",
+   "resumen": "La presidenta encargada de Venezuela anunció el indulto de más de 1.000 personas vinculadas al conflicto político; más de 300 están en prisión, según dijo. En Caracas fueron liberados unos 50 presos políticos recluidos en El Rodeo.",
+   "publicado": "2026-12-15T01:52:15-03:00",
+   "destacada": 3,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BBC Mundo",
+     "nota": "Rodríguez calificó la medida como el indulto más g",
+     "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Reporta la liberación de unos 50 presos desde El R",
+     "url": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/14/liberan-a-50-presos-politicos-en-caracas-tras-anuncio-de-indulto-a-mas-de-mil-personas-en-venezuela.shtml"
+    }
+   ]
+  },
+  {
+   "id": "mu-ucrania-canje",
+   "seccion": "mundo",
+   "titular": "Ucrania y Rusia concretan el mayor canje de la guerra: 3.400 soldados",
+   "resumen": "Ucrania y Rusia liberarán a 3.400 militares en dos días, en Bielorrusia, en el mayor intercambio de prisioneros desde el inicio de la guerra en 2022. Ese país ha acogido unos 80 canjes desde entonces.",
+   "publicado": "2026-12-15T08:04:20-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html"
+    }
+   ]
+  },
+  {
+   "id": "mu-milei-crisis",
+   "seccion": "mundo",
+   "titular": "Una muerte y denuncias de corrupción sacuden al gobierno de Milei",
+   "resumen": "Un alto funcionario investigado por presuntas irregularidades en el servicio de salud para jubilados apareció muerto en el sur de Argentina. El hecho desató denuncias de corrupción y acusaciones internas dentro del gobierno.",
+   "publicado": "2026-12-15T06:30:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/argentina/2026-12-15/una-muerte-denuncias-de-corrupcion-y-acusaciones-internas-sacuden-al-gobierno-de-milei.html"
+    }
+   ]
+  },
+  {
+   "id": "tc-oracle-gpus",
+   "seccion": "tecnologia",
+   "titular": "Oracle dice haber vendido las GPU que Microsoft dejó de usar",
+   "resumen": "Oracle confirmó que Microsoft cerró un contrato grande de nube y aseguró que vendió de inmediato esas GPU. En paralelo, la compañía afirmó que su plan de infraestructura de IA está financiado hasta 2030.",
+   "publicado": "2026-12-14T22:06:42-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "Detalla la venta de las GPU tras el cierre del con",
+     "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+    },
+    {
+     "medio": "TechCrunch",
+     "nota": "Oracle afirma estar financiada hasta 2030; sus obl",
+     "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+    }
+   ]
+  },
+  {
+   "id": "tc-perplexity-35b",
+   "seccion": "tecnologia",
+   "titular": "Perplexity levanta capital a una valoración de US$ 35.000 millones",
+   "resumen": "Perplexity cerró una ronda a una valoración de US$ 35.000 millones, con participación de Nvidia. TechCrunch vinculó la operación al giro de la compañía hacia la inteligencia artificial para empresas.",
+   "publicado": "2026-12-14T17:41:52-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    }
+   ]
+  },
+  {
+   "id": "tc-clickhouse-500m",
+   "seccion": "tecnologia",
+   "titular": "ClickHouse levanta US$ 500 millones y queda valorada en US$ 25.000 millones",
+   "resumen": "La startup de bases de datos para agentes de inteligencia artificial recibió US$ 500 millones de Goldman Sachs. Con esta ronda, su valoración pasó de US$ 15.000 millones a US$ 25.000 millones en cerca de un año.",
+   "publicado": "2026-12-14T16:20:57-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+    }
+   ]
+  },
+  {
+   "id": "tc-deepseek-flash",
+   "seccion": "tecnologia",
+   "titular": "DeepSeek publica la versión Flash de su modelo v4.1",
+   "resumen": "DeepSeek publicó el modelo DeepSeek-v4.1-Flash-1214 en la documentación de su API, con fecha 14 de diciembre. El anuncio registró 2.206 puntos y 931 comentarios en Hacker News.",
+   "publicado": "2026-12-14T09:40:17-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Hacker News",
+     "nota": "",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    }
+   ]
+  },
+  {
+   "id": "tc-tesla-fsd-ue",
+   "seccion": "tecnologia",
+   "titular": "Tesla anuncia que la UE aprobó su sistema FSD supervisado",
+   "resumen": "Tesla informó que los países de la Unión Europea votaron a favor de aprobar su sistema de conducción autónoma supervisado, FSD. Según la empresa, la decisión abre la puerta a usarlo en países como España.",
+   "publicado": "2026-12-15T08:24:45-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Xataka",
+     "nota": "",
+     "url": "https://www.xataka.com/movilidad/tesla-anuncia-que-ue-ha-aprobado-fsd-toda-europa-que-veamos-accion-espana-pronto-otra-historia"
+    }
+   ]
+  },
+  {
+   "id": "tc-fcc-marketplaces",
+   "seccion": "tecnologia",
+   "titular": "La FCC exigirá identificar equipos electrónicos en marketplaces desde 2027",
+   "resumen": "Desde el 1 de junio de 2027, la FCC exigirá que los marketplaces en línea exhiban el identificador FCC de ciertos equipos electrónicos. La agencia busca reducir la venta de productos prohibidos, inseguros o que no cumplen la norma.",
+   "publicado": "2026-12-14T16:41:50-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok"
+    }
+   ]
+  },
+  {
+   "id": "pr-metaview-adopcion",
+   "seccion": "producto",
+   "titular": "Metaview subió la adopción interna de IA hasta el 90%",
+   "resumen": "Nick Mayhew, de Metaview, describe el esquema con Claude Code, un conector MCP y un agente de Slack que llevó la adopción de IA desde menos del 20% hasta el 90% en menos de un año.",
+   "publicado": "2026-12-09T10:02:44-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Lenny's Newsletter",
+     "nota": "",
+     "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company"
+    }
+   ]
+  },
+  {
+   "id": "pr-management-prism",
+   "seccion": "producto",
+   "titular": "Lenny publica un marco de nueve frases para evaluar la gestión",
+   "resumen": "El newsletter presenta el Management Prism, nueve frases para evaluar habilidades, estrategias y visión de un manager. El texto apunta a la formación de jefaturas que muchas personas no reciben al ser promovidas.",
+   "publicado": "2026-12-08T11:31:17-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Lenny's Newsletter",
+     "nota": "",
+     "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never"
+    }
+   ]
+  },
+  {
+   "id": "pr-especificidad",
+   "seccion": "producto",
+   "titular": "Cutler retoma la especificidad como herramienta para decidir en el trabajo",
+   "resumen": "En TBM 455, John Cutler retoma la serie de Liron Shapira de 2019 sobre la especificidad. Plantea esa capacidad como una herramienta para pensar y decidir con más precisión en el trabajo.",
+   "publicado": "2026-12-11T05:37:15-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "The Beautiful Mess",
+     "nota": "",
+     "url": "https://cutlefish.substack.com/p/tbm-455-specificity"
+    }
+   ]
+  },
+  {
+   "id": "pr-diferencias-trabajo",
+   "seccion": "producto",
+   "titular": "Cutler propone una guía para entender las diferencias en el trabajo",
+   "resumen": "John Cutler publica un ensayo para interpretar las diferencias dentro de los equipos de trabajo. La edición incluye una invitación a un encuentro comunitario gratuito para discutir esas ideas.",
+   "publicado": "2026-12-13T15:40:00-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "The Beautiful Mess",
+     "nota": "",
+     "url": "https://cutlefish.substack.com/p/tbm-456-making-sense-of-our-differences"
+    }
+   ]
+  },
+  {
+   "id": "pr-community-wisdom",
+   "seccion": "producto",
+   "titular": "Comunidad de Lenny aborda ascensos, investigación B2B y despidos",
+   "resumen": "La edición 309 de Community Wisdom reúne consultas sobre sentirse sobrepasado tras un ascenso a director, reclutar participantes de investigación B2B y publicar un despido en LinkedIn, entre otros temas de gestión.",
+   "publicado": "2026-12-12T13:54:41-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Lenny's Newsletter",
+     "nota": "",
+     "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater"
+    }
+   ]
+  },
+  {
+   "id": "ft-cmf-apps-credito",
+   "seccion": "fintech",
+   "titular": "La CMF denuncia 12 apps de crédito por presunta estafa y usura",
+   "resumen": "La Comisión para el Mercado Financiero denunció ante el Ministerio Público a los responsables de 12 aplicaciones que ofrecen créditos sin estar reguladas. También alertó sobre dos sitios que exigirían pagos anticipados y no entregarían el préstamo.",
+   "publicado": "2026-12-12T11:54:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "",
+     "url": "https://chocale.cl/2026/12/cmf-alerto-y-denuncio-a-entidades-que-ofrecen-creditos-online-por-presuntos-delitos-de-estafa-usura-y-extorsion/"
+    }
+   ]
+  },
+  {
+   "id": "ft-redsys-tarjetas",
+   "seccion": "fintech",
+   "titular": "Bancos bloquean miles de tarjetas tras el hackeo de Redsys",
+   "resumen": "Redsys, la plataforma de pagos con tarjeta, admitió un hackeo durante los últimos días de noviembre. Los bancos bloquearon miles de tarjetas para contener un eventual aumento del fraude.",
+   "publicado": "2026-12-15T08:32:06-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html"
+    }
+   ]
+  },
+  {
+   "id": "ft-cftc-prediction",
+   "seccion": "fintech",
+   "titular": "Fiscales estatales demandan para frenar apuestas en mercados de predicción",
+   "resumen": "Un grupo de 24 fiscales generales estatales demandó para bloquear una norma federal que permitiría a mercados de predicción, como Kalshi y Polymarket, ofrecer apuestas deportivas. La acción apunta a una regla de la CFTC.",
+   "publicado": "2026-12-14T20:29:12-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+    }
+   ]
+  },
+  {
+   "id": "ft-riesgos-terceros",
+   "seccion": "fintech",
+   "titular": "Caídas de servicio muestran el riesgo de terceros en banca e IA",
+   "resumen": "El newsletter Fintech Business Weekly analiza caídas de servicio y el riesgo de proveedores externos ante hackeos con IA. Informa además que Evolve pactó US$ 9,95 millones en la demanda de Synapse y que EasyPay acordó con el fiscal general de Nueva York.",
+   "publicado": "2026-12-13T10:59:29-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Fintech Business Weekly",
+     "nota": "",
+     "url": "https://fintechbusinessweekly.substack.com/p/outages-illustrate-growing-risks"
+    }
+   ]
+  },
+  {
+   "id": "ft-bpi-agentes",
+   "seccion": "fintech",
+   "titular": "Fintech Takes resume los pedidos de la BPI sobre IA agéntica",
+   "resumen": "Fintech Takes resume la lista de pedidos de la BPI sobre el uso de inteligencia artificial agéntica en la banca. La edición del 14 de diciembre también incluye tres noticias y dos lecturas recomendadas.",
+   "publicado": "2026-12-14T20:22:16-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Fintech Takes",
+     "nota": "",
+     "url": "https://fintechtakes.com/p/bpi-s-agentic-ai-wishlist"
+    }
+   ]
+  }
+ ]
+}
