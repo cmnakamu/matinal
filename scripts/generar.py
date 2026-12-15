@@ -123,7 +123,9 @@ def leer_feeds(cfg: dict, ahora: datetime, vistas: set[str]):
             try:
                 if url not in ya_leidos:
                     r = requests.get(url, timeout=25, headers={
-                        "User-Agent": "Mozilla/5.0 (compatible; ElMatinal/1.0; lector RSS personal)"})
+                        "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                                       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"),
+                        "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.8"})
                     r.raise_for_status()
                     ya_leidos[url] = r.content
                 d = feedparser.parse(ya_leidos[url])

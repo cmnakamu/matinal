@@ -6,7 +6,7 @@
 #   max_por_feed   -> cuántas entradas recientes se toman de cada feed
 #   feeds          -> feeds RSS (lectura directa, gratis y sin inventos)
 #
-# Estado de los feeds (revisado el 14-dic-2026):
+# Estado de los feeds (primera corrida en GitHub, 14-dic-2026):
 #   [ok]     respondió con noticias de esa semana
 #   [probar] URL estándar del sitio, no comprobada. Si falla, aparece
 #            en "Fuentes que no respondieron" al pie de la página.
@@ -15,7 +15,7 @@
 # así que Producto y Fintech solo muestran lo nuevo de cada semana.
 
 modelo: grok-4.7
-max_turnos: 6            # rondas de búsqueda que puede hacer Grok
+max_turnos: 3            # rondas de búsqueda de Grok (más rondas = más tokens y más costo)
 dias_sin_repetir: 7
 
 # Patrones de URL que se descartan siempre (columnas de opinión).
@@ -51,8 +51,6 @@ secciones:
         url: https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml
       - medio: Ex-Ante                # [ok]
         url: https://www.ex-ante.cl/feed/
-      - medio: El Mostrador           # [probar]
-        url: https://www.elmostrador.cl/feed/
 
   mundo:
     nombre: Mundo
@@ -60,9 +58,9 @@ secciones:
     max_noticias: 3
     max_por_feed: 15
     feeds:
-      - medio: BBC Mundo              # [probar]
+      - medio: BBC Mundo              # [ok]
         url: https://feeds.bbci.co.uk/mundo/rss.xml
-      - medio: El País América        # [probar]
+      - medio: El País América        # [ok]
         url: https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada
 
   tecnologia:
@@ -73,17 +71,17 @@ secciones:
     feeds:
       - medio: TLDR                   # [ok] solo trae el titular del día
         url: https://tldr.tech/api/rss/tech
-      - medio: TLDR AI                # [probar]
+      - medio: TLDR AI                # [ok]
         url: https://tldr.tech/api/rss/ai
-      - medio: The Verge              # [probar]
+      - medio: The Verge              # [ok]
         url: https://www.theverge.com/rss/index.xml
-      - medio: TechCrunch             # [probar]
+      - medio: TechCrunch             # [ok]
         url: https://techcrunch.com/feed/
-      - medio: Hacker News            # [probar] solo lo que pasa de 250 puntos
+      - medio: Hacker News            # [ok] solo lo que pasa de 250 puntos
         url: https://hnrss.org/frontpage?points=250
       - medio: LatamList              # [ok]
         url: https://latamlist.com/feed/
-      - medio: Xataka                 # [probar]
+      - medio: Xataka                 # [ok]
         url: https://www.xataka.com/feedburner.xml
 
   producto:
@@ -96,14 +94,12 @@ secciones:
         url: https://www.lennysnewsletter.com/feed
       - medio: The Product Compass    # [ok]
         url: https://www.productcompass.pm/feed
-      - medio: The Beautiful Mess     # [probar]
+      - medio: The Beautiful Mess     # [falló el 14-dic: 403 de Substack; se reintenta con otro user-agent]
         url: https://cutlefish.substack.com/feed
-      - medio: Growth Unhinged        # [probar]
+      - medio: Growth Unhinged        # [ok]
         url: https://www.growthunhinged.com/feed
-      - medio: SVPG                   # [probar]
+      - medio: SVPG                   # [ok]
         url: https://www.svpg.com/feed/
-      - medio: Mind the Product       # [probar]
-        url: https://www.mindtheproduct.com/feed/
 
   fintech:
     nombre: Fintech
@@ -111,11 +107,11 @@ secciones:
     max_noticias: 5
     max_por_feed: 6
     feeds:
-      - medio: Fintech Business Weekly   # [probar]
+      - medio: Fintech Business Weekly   # [falló el 14-dic: 403 de Substack; se reintenta con otro user-agent]
         url: https://fintechbusinessweekly.substack.com/feed
-      - medio: Fintech Takes             # [probar]
+      - medio: Fintech Takes             # [ok]
         url: https://fintechtakes.com/feed
-      - medio: Finextra                  # [probar] el feed parecía desactualizado
+      - medio: Finextra                  # [ok]
         url: https://www.finextra.com/rss/headlines.aspx
       - medio: LatamList                 # [ok] Grok elige solo lo que sea fintech
         url: https://latamlist.com/feed/

@@ -4,7 +4,12 @@ on:
   schedule:
     # 09:17 UTC = 06:17 en Chile con horario de verano (UTC-3) y 05:17 en invierno (UTC-4).
     - cron: "17 9 * * *"
-  workflow_dispatch: {}   # botón "Run workflow" para generarla a mano
+  workflow_dispatch: {}   # botón "Run workflow": genera una edición nueva y publica
+  push:                   # cambios en la página o el workflow: solo publica, sin llamar a Grok
+    branches: [main]
+    paths:
+      - "docs/index.html"
+      - ".github/workflows/edicion-diaria.yml"
 
 permissions:
   contents: write   # guardar la edición y el archivo en el repo
@@ -23,22 +28,26 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
+        if: github.event_name != 'push'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Instalar dependencias
+        if: github.event_name != 'push'
         run: pip install -r requirements.txt
 
       - name: Generar la edición con Grok
+        if: github.event_name != 'push'
         env:
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
         run: python scripts/generar.py
 
       - name: Guardar en el repo
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -49,7 +58,7 @@ jobs:
           fi
 
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
       - id: deploy

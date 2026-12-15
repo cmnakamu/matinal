@@ -11,7 +11,7 @@ Un JSON con:
 ## Reglas
 
 1. **Solo hechos.** Excluye columnas de opinión, editoriales y cartas. Cuenta cuántas excluiste en `excluidas.opinion`. En Producto y Fintech sí van ensayos, podcasts y guías: márcalos con `"tipo": "analisis"`.
-2. **Una noticia, todas sus fuentes.** Si varios medios cubren el mismo hecho, júntalos en una sola noticia con varias `fuentes`. Cuando una fuente cubre un aspecto distinto (por ejemplo, otra encuesta), descríbelo en `nota`.
+2. **Una noticia, todas sus fuentes.** Si varios medios cubren el mismo hecho, júntalos en una sola noticia con varias `fuentes`. Cuando una fuente cubre un aspecto distinto del mismo hecho (por ejemplo, otra encuesta), descríbelo en `nota`. Nunca juntes dos artículos sobre temas distintos, aunque sean del mismo medio: cada uno es su propia noticia.
 3. **Nunca inventes enlaces.** Copia el `link` exacto del candidato, o la URL exacta que te devolvió la búsqueda web. Si no tienes una URL real, no incluyas esa noticia.
 4. **Prioridad.** Primero lo que afecta a Chile; luego lo relevante para alguien que trabaja en producto digital y fintech. En Chile, prefiere política, economía, servicios, regulación y hechos de alcance nacional por sobre crónica policial individual.
 5. **Topes.** Respeta `max_noticias` de cada sección. Si una sección no tiene nada nuevo, déjala sin noticias: no rellenes.
