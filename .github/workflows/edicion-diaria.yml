@@ -2,9 +2,13 @@ name: Edición diaria
 
 on:
   schedule:
-    # 09:17 UTC = 06:17 en Chile con horario de verano (UTC-3) y 05:17 en invierno (UTC-4).
+    # GitHub a veces atrasa o se salta los horarios programados, así que hay tres intentos.
+    # Solo el primero que funcione genera la edición; los demás ven que ya existe y no gastan API.
+    # Horas en UTC: 06:17, 07:07 y 07:47 en Chile con horario de verano (una hora antes en invierno).
     - cron: "17 9 * * *"
-  workflow_dispatch: {}   # botón "Run workflow": genera una edición nueva y publica
+    - cron: "7 10 * * *"
+    - cron: "47 10 * * *"
+  workflow_dispatch: {}   # botón "Run workflow": genera la edición de nuevo (aunque ya exista) y publica
   push:                   # cambios en la página o el workflow: solo publica, sin llamar a Grok
     branches: [main]
     paths:
@@ -44,7 +48,12 @@ jobs:
         if: github.event_name != 'push'
         env:
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
-        run: python scripts/generar.py
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python scripts/generar.py --si-falta
+          else
+            python scripts/generar.py
+          fi
 
       - name: Guardar en el repo
         if: github.event_name != 'push'

@@ -361,6 +361,8 @@ def main() -> int:
     ap.add_argument("--respuesta", help="usar un archivo como respuesta de Grok (pruebas)")
     ap.add_argument("--salida", default=str(RAIZ / "docs"), help="carpeta de salida")
     ap.add_argument("--fecha", help="forzar la fecha de la edición (AAAA-MM-DD)")
+    ap.add_argument("--si-falta", action="store_true",
+                    help="no hace nada si la edición de hoy ya existe (para los horarios de respaldo)")
     a = ap.parse_args()
 
     cfg = yaml.safe_load((RAIZ / "fuentes.yaml").read_text(encoding="utf-8"))
@@ -372,6 +374,9 @@ def main() -> int:
     archivo = salida / "archivo"
 
     log(f"El Matinal · {hoy}")
+    if a.si_falta and (archivo / f"{hoy}.json").exists():
+        log("La edición de hoy ya existe: no se genera otra.")
+        return 0
     vistas = urls_vistas(archivo, hoy, int(cfg.get("dias_sin_repetir", 7)))
 
     if a.candidatos:
