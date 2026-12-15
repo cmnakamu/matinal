@@ -1,0 +1,121 @@
+# Fuentes de El Matinal
+# ---------------------------------------------------------------
+# Cada sección tiene:
+#   ventana_horas  -> cuánto hacia atrás se buscan noticias en los feeds
+#   max_noticias   -> tope de noticias en la edición
+#   max_por_feed   -> cuántas entradas recientes se toman de cada feed
+#   feeds          -> feeds RSS (lectura directa, gratis y sin inventos)
+#
+# Estado de los feeds (revisado el 14-dic-2026):
+#   [ok]     respondió con noticias de esa semana
+#   [probar] URL estándar del sitio, no comprobada. Si falla, aparece
+#            en "Fuentes que no respondieron" al pie de la página.
+#
+# Las noticias que ya salieron en los últimos 7 días no se repiten,
+# así que Producto y Fintech solo muestran lo nuevo de cada semana.
+
+modelo: grok-4.7
+max_turnos: 6            # rondas de búsqueda que puede hacer Grok
+dias_sin_repetir: 7
+
+# Patrones de URL que se descartan siempre (columnas de opinión).
+excluir_url:
+  - /opinion/
+  - /columnas/
+  - /columna/
+
+# Búsqueda web de Grok, solo para sitios sin RSS. Máximo 5 dominios.
+busqueda_web:
+  activa: true
+  dominios:
+    - biobiochile.cl
+    - 24horas.cl
+    - cnnchile.com
+    - fintechile.org
+    - chocale.cl
+
+# Búsqueda en X (usa la misma API key de Grok, no necesitas la API de X).
+# Apagada por defecto: actívala si quieres sumar cuentas específicas.
+busqueda_x:
+  activa: false
+  cuentas: []            # ej.: [lennysan, shreyas]  (sin @, máximo 20)
+
+secciones:
+  chile:
+    nombre: Chile
+    ventana_horas: 24
+    max_noticias: 9
+    max_por_feed: 30
+    feeds:
+      - medio: Cooperativa            # [ok]
+        url: https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml
+      - medio: Ex-Ante                # [ok]
+        url: https://www.ex-ante.cl/feed/
+      - medio: El Mostrador           # [probar]
+        url: https://www.elmostrador.cl/feed/
+
+  mundo:
+    nombre: Mundo
+    ventana_horas: 24
+    max_noticias: 3
+    max_por_feed: 15
+    feeds:
+      - medio: BBC Mundo              # [probar]
+        url: https://feeds.bbci.co.uk/mundo/rss.xml
+      - medio: El País América        # [probar]
+        url: https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada
+
+  tecnologia:
+    nombre: Tecnología
+    ventana_horas: 24
+    max_noticias: 6
+    max_por_feed: 12
+    feeds:
+      - medio: TLDR                   # [ok] solo trae el titular del día
+        url: https://tldr.tech/api/rss/tech
+      - medio: TLDR AI                # [probar]
+        url: https://tldr.tech/api/rss/ai
+      - medio: The Verge              # [probar]
+        url: https://www.theverge.com/rss/index.xml
+      - medio: TechCrunch             # [probar]
+        url: https://techcrunch.com/feed/
+      - medio: Hacker News            # [probar] solo lo que pasa de 250 puntos
+        url: https://hnrss.org/frontpage?points=250
+      - medio: LatamList              # [ok]
+        url: https://latamlist.com/feed/
+      - medio: Xataka                 # [probar]
+        url: https://www.xataka.com/feedburner.xml
+
+  producto:
+    nombre: Producto
+    ventana_horas: 168
+    max_noticias: 5
+    max_por_feed: 4
+    feeds:
+      - medio: Lenny's Newsletter     # [ok]
+        url: https://www.lennysnewsletter.com/feed
+      - medio: The Product Compass    # [ok]
+        url: https://www.productcompass.pm/feed
+      - medio: The Beautiful Mess     # [probar]
+        url: https://cutlefish.substack.com/feed
+      - medio: Growth Unhinged        # [probar]
+        url: https://www.growthunhinged.com/feed
+      - medio: SVPG                   # [probar]
+        url: https://www.svpg.com/feed/
+      - medio: Mind the Product       # [probar]
+        url: https://www.mindtheproduct.com/feed/
+
+  fintech:
+    nombre: Fintech
+    ventana_horas: 168
+    max_noticias: 5
+    max_por_feed: 6
+    feeds:
+      - medio: Fintech Business Weekly   # [probar]
+        url: https://fintechbusinessweekly.substack.com/feed
+      - medio: Fintech Takes             # [probar]
+        url: https://fintechtakes.com/feed
+      - medio: Finextra                  # [probar] el feed parecía desactualizado
+        url: https://www.finextra.com/rss/headlines.aspx
+      - medio: LatamList                 # [ok] Grok elige solo lo que sea fintech
+        url: https://latamlist.com/feed/

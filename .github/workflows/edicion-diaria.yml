@@ -1,0 +1,56 @@
+name: Edición diaria
+
+on:
+  schedule:
+    # 09:17 UTC = 06:17 en Chile con horario de verano (UTC-3) y 05:17 en invierno (UTC-4).
+    - cron: "17 9 * * *"
+  workflow_dispatch: {}   # botón "Run workflow" para generarla a mano
+
+permissions:
+  contents: write   # guardar la edición y el archivo en el repo
+  pages: write      # publicar en GitHub Pages
+  id-token: write
+
+concurrency:
+  group: el-matinal
+  cancel-in-progress: false
+
+jobs:
+  edicion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Generar la edición con Grok
+        env:
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+        run: python scripts/generar.py
+
+      - name: Guardar en el repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if ! git diff --cached --quiet; then
+            git commit -m "Edición $(TZ=America/Santiago date +%F)"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4
