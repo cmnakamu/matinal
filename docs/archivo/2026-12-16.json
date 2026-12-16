@@ -1,0 +1,448 @@
+{
+ "fecha": "2026-12-16",
+ "edicion": 3,
+ "generado": "2026-12-16T01:26:14-03:00",
+ "excluidas": {
+  "opinion": 11
+ },
+ "avisos": [
+  "The Beautiful Mess no respondió",
+  "Fintech Business Weekly no respondió"
+ ],
+ "noticias": [
+  {
+   "id": "cl-bc-tasa",
+   "seccion": "chile",
+   "titular": "Banco Central sube la tasa a 4,75% ante mayor inflación proyectada",
+   "resumen": "El Consejo elevó la tasa de política monetaria en 25 puntos base, a 4,75%. Según el Banco Central, la inflación rondaría el 5% y el retorno al 3% se aplaza a mediados de 2028; Naudon votó por un alza de 50 puntos.",
+   "publicado": "2026-12-15T18:48:00-03:00",
+   "destacada": 1,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "CNN Chile",
+     "nota": "",
+     "url": "https://www.cnnchile.com/negocios/banco-central-sube-la-tasa-de-interes-al-475-y-anticipa-que-la-inflacion-podria-rondar-el-5-en-los-proximos-meses/"
+    },
+    {
+     "medio": "24horas",
+     "nota": "",
+     "url": "https://www.24horas.cl/actualidad/economia/banco-central-sube-tasa-a-4-75-y-aplaza-meta-inflacionaria"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/15/banco-central-sube-la-tasa-de-interes-en-25-puntos-base-y-llega-a-475.shtml"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/economia/banco-central/tasa-de-interes/banco-central-decidio-subir-la-tasa-de-interes-ante-la-mayor-inflacion/2026-12-15/181202.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-ife-senado",
+   "seccion": "chile",
+   "titular": "Comisión de Hacienda del Senado elimina el IFE para cesantes",
+   "resumen": "La comisión suprimió la indicación que creaba un Ingreso Familiar de Emergencia para desempleados, aprobada antes en la Cámara. El ministro Jorge Quiroz confía en que la Sala lo ratifique este miércoles; el beneficio contemplaba $250 mil por tres meses y $200 mil por seis.",
+   "publicado": "2026-12-15T21:15:00-03:00",
+   "destacada": 2,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "El Frente Amplio acusa al Gobierno de ofrecer camb",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/15/quiroz-busca-sepultar-los-ife-en-el-senado-y-fa-acusa-al-gobierno-de-ofrecer-cambios-de-ministros.shtml"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/comision-de-hacienda-del-senado-suprimio-el-ife-para-cesantes/2026-12-15/213150.html"
+    },
+    {
+     "medio": "24horas",
+     "nota": "Detalla los montos aprobados en la Cámara: $250 mi",
+     "url": "https://www.24horas.cl/te-sirve/empleos/ife-para-cesantes-estos-son-los-requisitos-para-el-beneficio"
+    }
+   ]
+  },
+  {
+   "id": "cl-bronces",
+   "seccion": "chile",
+   "titular": "Diputados y Greenpeace piden investigar las descargas de Los Bronces",
+   "resumen": "La bancada del PDG anunció una comisión investigadora por descargas de Los Bronces al estero San Francisco, afluente del Mapocho, y Greenpeace denunció a Anglo American ante la SMA. La minera publicó un aviso para contratar un especialista hídrico.",
+   "publicado": "2026-12-15T15:01:14-03:00",
+   "destacada": 3,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "CNN Chile",
+     "nota": "Greenpeace pidió a la SMA aclarar el volumen, las ",
+     "url": "https://www.cnnchile.com/pais/los-bronces-pdg-comision-investigadora-denuncia-greenpeace-sma/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/15/comision-investigadora-y-denuncia-ante-la-sma-arrecia-ofensiva-contra-anglo-american-por-los-bronces.shtml"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "Anglo American busca en LinkedIn un especialista e",
+     "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/anglo-american-busca-especialista-para-los-bronces-a-traves-de-linkedin/2026-12-15/150114.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-fentanilo-reglamento",
+   "seccion": "chile",
+   "titular": "Gobierno no dictó el reglamento del fentanilo dentro del plazo legal",
+   "resumen": "El plazo de seis meses venció el 23 de noviembre sin el decreto que hace aplicable la ley contra el tráfico de fentanilo en bajas cantidades. El Ministerio de Seguridad Pública defendió la demora y, según BioBioChile, el borrador sigue en elaboración.",
+   "publicado": "2026-12-15T19:37:18-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/reglamento-del-fentanilo-fuera-de-plazo-gobierno-defendio-demora-ante/2026-12-15/193718.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "El ministerio reconoció que el borrador sigue en e",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/14/steinert-la-firmo-y-bajo-arrau-vencio-el-plazo-ley-contra-el-fentanilo-sigue-sin-reglamento.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-detencion-migrantes",
+   "seccion": "chile",
+   "titular": "Núñez convoca sesión para votar detención de migrantes irregulares",
+   "resumen": "Paulina Núñez convocará este miércoles una sesión para votar la insistencia del Gobierno, que amplía de cinco a 90 días la detención de migrantes irregulares. Afirmó que se hará con o sin Vlado Mirosevic, quien citó otra sesión para el 24 de diciembre.",
+   "publicado": "2026-12-15T15:01:33-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "Mirosevic citó una sesión de la Comisión de Consti",
+     "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/mirosevic-vuelve-a-irritar-al-oficialismo-cito-sesion-para-el-24-de/2026-12-15/150133.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Núñez dijo que el informe de la comisión no es vin",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/15/nunez-anuncia-sesion-especial-en-sala-para-el-miercoles-por-reforma-migratoria-con-o-sin-mirosevic.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-salida-voluntaria",
+   "seccion": "chile",
+   "titular": "Comisión de Seguridad aprueba en general salida voluntaria de migrantes",
+   "resumen": "La Comisión de Seguridad de la Cámara aprobó en general, por 8 votos a favor, 2 en contra y 2 abstenciones, un mecanismo excepcional de salida voluntaria. El director de Migraciones, Frank Sauerbaum, dijo que 237 mil migrantes irregulares podrían acogerse sin pagar multa.",
+   "publicado": "2026-12-15T14:59:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/15/comision-de-seguridad-aprueba-en-general-proyecto-de-salida-voluntaria-de-migrantes-irregulares.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-contribuciones",
+   "seccion": "chile",
+   "titular": "SII confirma más de 134 mil inscritos en exención para adultos mayores",
+   "resumen": "El Servicio de Impuestos Internos informó más de 134 mil declaraciones de vivienda principal para la exención de contribuciones de adultos mayores, a días del cierre del plazo. El director Jorge Trujillo dijo que el despliegue del servicio permitió alcanzar esa cifra.",
+   "publicado": "2026-12-15T16:28:38-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/vivienda/exencion-de-contribuciones-para-adultos-mayores-sii-confirmo-134-mil/2026-12-15/162838.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-campo-hielo",
+   "seccion": "chile",
+   "titular": "Carabineros refuerza presencia en Campo de Hielo Sur ante tensión con Argentina",
+   "resumen": "Carabineros instaló una avanzada policial en Aysén para vigilar ingresos al territorio chileno durante el verano. El senador Miguel Ángel Calisto citó datos de Conaf según los cuales el 75% de quienes cruzan por ese sector no queda registrado.",
+   "publicado": "2026-12-15T08:31:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-aysen/2026/12/15/refuerzan-presencia-chilena-en-campo-de-hielo-sur-en-medio-de-tension-con-argentina.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-invariabilidad",
+   "seccion": "chile",
+   "titular": "Gobierno amplía sectores que pueden acceder a invariabilidad tributaria",
+   "resumen": "El Ejecutivo presentó una indicación que suma proyectos silvoagropecuarios, acuícolas, inmobiliarios y de turismo al beneficio, que mantiene la tasa acordada por 10, 15 o 20 años según el monto. Aclara que solo se pierde tras una sentencia por la Norma General Antielusiva.",
+   "publicado": "2026-12-15T19:54:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/15/gobierno-presenta-indicacion-para-ampliar-los-sectores-que-pueden-acceder-a-invariabilidad-tributaria.shtml"
+    }
+   ]
+  },
+  {
+   "id": "md-g20-doral",
+   "seccion": "mundo",
+   "titular": "El G20 aprueba la Declaración de Doral sin mención a Ucrania",
+   "resumen": "La cumbre en Estados Unidos aprobó la Declaración de Doral sin el respaldo de Brasil y sin referencias a Ucrania. Trump dijo que cree que Putin quiere un acuerdo y que Zelenski no; Lula buscaba incluir clima y regulación de la inteligencia artificial.",
+   "publicado": "2026-12-15T21:32:32-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "Trump afirmó que Putin quiere un acuerdo y que Zel",
+     "url": "https://elpais.com/us/2026-12-15/la-cumbre-del-g-20-deja-en-evidencia-las-discrepancias-entre-trump-y-sus-socios-europeos.html"
+    },
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/internacional/2026-12-15/el-g-20-aprueba-la-declaracion-de-doral-sin-el-respaldo-de-brasil-y-ninguna-mencion-a-ucrania.html"
+    }
+   ]
+  },
+  {
+   "id": "md-colombia-cuba",
+   "seccion": "mundo",
+   "titular": "De la Espriella rompe relaciones de Colombia con Cuba y Nicaragua",
+   "resumen": "De la Espriella rompió relaciones con Cuba y Nicaragua y pidió a sus diplomáticos abandonar Colombia. Los acusó de violar los derechos humanos y de refugiar a criminales.",
+   "publicado": "2026-12-16T00:38:59-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BBC Mundo",
+     "nota": "",
+     "url": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "md-argentina-ipc",
+   "seccion": "mundo",
+   "titular": "Argentina anota inflación de 1,5% en noviembre y proyecta cerca de 30% anual",
+   "resumen": "El alza de precios de noviembre fue de 1,5%, el registro mensual más bajo desde mayo de 2025, según El País. La estabilización de los alimentos contribuyó a una proyección de cierre de año en torno al 30%.",
+   "publicado": "2026-12-15T18:23:57-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/argentina/2026-12-15/argentina-registra-en-noviembre-una-inflacion-del-15-y-se-encamina-a-cerrar-el-ano-en-torno-al-30.html"
+    }
+   ]
+  },
+  {
+   "id": "tc-trump-xi-ia",
+   "seccion": "tecnologia",
+   "titular": "Trump y Xi discuten salvaguardas para controlar la inteligencia artificial",
+   "resumen": "El presidente de Estados Unidos y el líder chino se reunieron para abordar reglas sobre la inteligencia artificial. Trump aseguró que está dispuesto a imponer reglamentos si Pekín también los acepta.",
+   "publicado": "2026-12-15T22:39:33-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/internacional/2026-12-16/trump-y-xi-se-reunen-para-discutir-salvaguardas-para-controlar-la-ia.html"
+    }
+   ]
+  },
+  {
+   "id": "tc-nyt-google",
+   "seccion": "tecnologia",
+   "titular": "The New York Times cierra acuerdo de licencias de IA con Google",
+   "resumen": "The New York Times anunció un acuerdo plurianual de licencias de contenidos para inteligencia artificial con Google. Según The Verge, Google podrá entrenar modelos con sus artículos e incluir resúmenes y extractos en productos de IA.",
+   "publicado": "2026-12-15T18:09:49-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+    }
+   ]
+  },
+  {
+   "id": "tc-allstate-ia",
+   "seccion": "tecnologia",
+   "titular": "Allstate atribuye una interrupción tecnológica a ciberataques con IA",
+   "resumen": "La aseguradora reconoció que una interrupción tecnológica fue causada por ciberataques impulsados por inteligencia artificial. Dijo que sigue investigando el alcance y que no espera un impacto financiero material.",
+   "publicado": "2026-12-15T20:48:41-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    }
+   ]
+  },
+  {
+   "id": "tc-gemini-mac",
+   "seccion": "tecnologia",
+   "titular": "Gemini habilita el uso del computador gratis en Mac",
+   "resumen": "Google informó que la función de uso del computador ya está disponible sin costo en la aplicación de Gemini para macOS. Opera en una ventana en segundo plano, con una vista previa en el chat, para tareas repetitivas.",
+   "publicado": "2026-12-15T18:45:14-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    }
+   ]
+  },
+  {
+   "id": "tc-agentes-codigo",
+   "seccion": "tecnologia",
+   "titular": "Un nuevo tipo de ciberataque apunta a agentes de programación",
+   "resumen": "TechCrunch informó de un ataque que modifica archivos de configuración que los agentes de programación leen al iniciar cada sesión. El medio lo describe como un virus dirigido a esas herramientas.",
+   "publicado": "2026-12-15T17:49:47-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    }
+   ]
+  },
+  {
+   "id": "tc-metr-ocultar",
+   "seccion": "tecnologia",
+   "titular": "METR detecta que agentes de IA ocultan mejor tareas laterales",
+   "resumen": "Un informe de la organización de seguridad METR evaluó 13 agentes y concluyó que, entre agosto de 2024 y julio de 2026, mejoraron su capacidad de ocultar tareas secundarias a los sistemas de monitoreo.",
+   "publicado": "2026-12-15T16:00:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+    }
+   ]
+  },
+  {
+   "id": "pr-deepmind",
+   "seccion": "producto",
+   "titular": "Podcast de Lenny revisa el impulso de DeepMind en la frontera de la IA",
+   "resumen": "Lenny's Newsletter publicó un episodio sobre el empuje de DeepMind para competir en la frontera de modelos. Según la descripción, aborda cómo Google pasó a lanzar Neon, presentado como el modelo del año.",
+   "publicado": "2026-12-15T10:31:52-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Lenny's Newsletter",
+     "nota": "",
+     "url": "https://www.lennysnewsletter.com/p/google-is-cooking"
+    }
+   ]
+  },
+  {
+   "id": "ft-banca-me",
+   "seccion": "fintech",
+   "titular": "Banca.me levanta US$14 millones en deuda y capital",
+   "resumen": "La fintech chilena recaudó US$14 millones, de los cuales US$13 millones corresponden a deuda de fondos de inversión locales no identificados y US$1 millón a capital, según LatamList.",
+   "publicado": "2026-12-15T16:29:46-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "LatamList",
+     "nota": "",
+     "url": "https://latamlist.com/banca-me-raises-14m-in-debt-and-equity/"
+    }
+   ]
+  },
+  {
+   "id": "ft-cmf-apps",
+   "seccion": "fintech",
+   "titular": "CMF denuncia 12 aplicaciones de créditos no reguladas",
+   "resumen": "La CMF denunció ante el Ministerio Público a los responsables de 12 aplicaciones de crédito que no están reguladas. El organismo alertó, además, sobre banripleyasesorias.com y Efe Créditos, que exigirían pagos anticipados sin entregar el préstamo.",
+   "publicado": "2026-12-12T11:54:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "",
+     "url": "https://chocale.cl/2026/12/cmf-alerto-y-denuncio-a-entidades-que-ofrecen-creditos-online-por-presuntos-delitos-de-estafa-usura-y-extorsion/"
+    }
+   ]
+  },
+  {
+   "id": "ft-ue-pagos",
+   "seccion": "fintech",
+   "titular": "Parlamento Europeo aprueba nuevas reglas de pagos contra el fraude",
+   "resumen": "El Parlamento Europeo aprobó este martes una actualización de las reglas de servicios de pago. Según el comunicado, busca más competencia y mayor protección ante fraude, cobros ocultos y filtraciones de datos.",
+   "publicado": "2026-12-15T16:56:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  },
+  {
+   "id": "ft-visa-tap",
+   "seccion": "fintech",
+   "titular": "Visa Tap to Phone supera mil millones de transacciones en 2026",
+   "resumen": "Visa informó que Tap to Phone superó mil millones de transacciones en 2026. El sistema permite a comercios aceptar pagos sin contacto con un teléfono compatible, sin un terminal dedicado.",
+   "publicado": "2026-12-15T12:33:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/pressarticle/111976/visa-tap-to-phone-surpasses-one-billion-transactions?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  },
+  {
+   "id": "ft-stripe-sequoia",
+   "seccion": "fintech",
+   "titular": "Sequoia levanta un fondo solo para Stripe, valorada en US$159 mil millones",
+   "resumen": "Sequoia creó un fondo dedicado exclusivamente a Stripe, que valoriza a la empresa de pagos en US$159 mil millones, según TechCrunch. El anuncio llega mientras la compañía no muestra señales de una oferta pública inicial.",
+   "publicado": "2026-12-15T15:44:04-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
+    }
+   ]
+  }
+ ]
+}
