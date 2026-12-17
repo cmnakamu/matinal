@@ -1,0 +1,499 @@
+{
+ "fecha": "2026-12-17",
+ "edicion": 4,
+ "generado": "2026-12-17T12:55:47-03:00",
+ "excluidas": {
+  "opinion": 19
+ },
+ "avisos": [
+  "The Beautiful Mess no respondió",
+  "Fintech Business Weekly no respondió"
+ ],
+ "noticias": [
+  {
+   "id": "cl-rau-gabinete",
+   "seccion": "chile",
+   "titular": "Kast acepta la renuncia de Rau y alista el cuarto cambio de gabinete",
+   "resumen": "El Presidente Kast aceptó la renuncia de Tomás Rau a Trabajo, presentada hace semanas. Rau atribuyó la salida a diferencias de criterio económico; el cuarto ajuste en nueve meses se oficializaría el viernes, con Schalper y Ramírez previstos.",
+   "publicado": "2026-12-17T11:29:20-03:00",
+   "destacada": 1,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/rau-revela-que-presento-su-renuncia-hace-semanas-y-se-despide-con/2026-12-17/100850.html"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "Adelantaba un ajuste centrado en el equipo económi",
+     "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/inminente-cambio-de-gabinete-el-cuarto-de-kast-en-nueve-meses-centrado/2026-12-17/074645.html"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "",
+     "url": "https://www.ex-ante.cl/politica/rau-renuncia-por-manejo-economico/"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "El 16 de diciembre también daba por salida a Danie",
+     "url": "https://www.ex-ante.cl/politica/inminente-rau-sale-trabajo-mas-economia/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Informa confirmados a Diego Schalper y Guillermo R",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/17/cambio-de-gabinete-schalper-y-remirez-llegan-al-gobierno-y-kast-evalua-mover-a-rincon.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-apuestas-online",
+   "seccion": "chile",
+   "titular": "El Senado aprueba prohibir la explotación de apuestas en línea",
+   "resumen": "La Sala aprobó indicaciones que prohíben explotar comercialmente plataformas de apuestas en línea no autorizadas y publicitarlas en el deporte. Según CNN Chile, bancos y medios de pago no podrían procesar esos depósitos; falta el trámite en la Cámara.",
+   "publicado": "2026-12-17T07:59:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "CNN Chile",
+     "nota": "Detalla efectos en depósitos, usuarios y fútbol; l",
+     "url": "https://www.cnnchile.com/pais/prohibicion-casas-apuestas-online-chile-que-implica-usuarios-depositos-futbol/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Las indicaciones las impulsó el senador Iván Flore",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/16/flores-celebra-golazo-de-media-cancha-prohibicion-de-casas-de-apuestas-en-linea-aprobada-por-senado.shtml"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "La agrupación aPAL dijo que la medida protege un m",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/17/agrupacion-de-casas-de-apuestas-en-linea-arremete-contra-la-prohibicion-aprobada-en-el-senado.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-ife-cesantes",
+   "seccion": "chile",
+   "titular": "El Senado declara inadmisible el IFE para personas cesantes",
+   "resumen": "La Sala declaró inadmisibles las indicaciones, aprobadas el lunes en la Cámara, que creaban un Ingreso Familiar de Emergencia para desempleados. El proyecto del PC y el Frente Amplio proponía aportes de hasta $250.000 mensuales.",
+   "publicado": "2026-12-16T22:22:28-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/senado-declaro-inadmisible-el-ife-para-cesantes/2026-12-16/222228.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-walker-cpc",
+   "seccion": "chile",
+   "titular": "Antonio Walker es elegido presidente de la CPC para 2027-2028",
+   "resumen": "El exministro y líder de la SNA, Antonio Walker, fue elegido por los consejeros de las seis ramas de la CPC. Sucederá a Susana Jiménez al frente del principal gremio empresarial.",
+   "publicado": "2026-12-17T11:13:04-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/economia/empresas/antonio-walker-confirmado-como-nuevo-presidente-de-la-cpc/2026-12-17/111304.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-dolar-cobre",
+   "seccion": "chile",
+   "titular": "El dólar cae a $1.010 en la apertura, impulsado por el cobre",
+   "resumen": "La divisa cedió $6,40 y llegó a $1.009,60 en la Bolsa Electrónica, según BioBioChile. El cobre avanzaba a US$5,45 la libra en Nueva York, según un analista de Capitaria citado por el medio.",
+   "publicado": "2026-12-17T10:02:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "También atribuye parte del movimiento al alza reci",
+     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/17/dolar-cae-hacia-niveles-1-010-ante-una-recuperacion-del-cobre-que-da-soporte-al-peso-chileno.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-sqm-nulidad",
+   "seccion": "chile",
+   "titular": "La Corte anula el juicio del caso SQM y Longueira responde",
+   "resumen": "La Corte de Apelaciones de Santiago anuló el juicio oral que absolvió a Pablo Longueira y a los demás imputados del caso SQM. Longueira dijo que la decisión no lo amedrenta; la fiscal Perivancich respondió que la acusación se presentó en julio de 2018.",
+   "publicado": "2026-12-17T08:36:26-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/longueira-asegura-que-la-nulidad-del-juicio-de-sqm-no-lo-amedrenta/2026-12-17/001540.html"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "La fiscal regional de Valparaíso, Claudia Perivanc",
+     "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/fiscalia-se-dice-facil-que-el-caso-sqm-duro-mas-de-10-anos-pero-muchas/2026-12-17/083626.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-odecu-rotulado",
+   "seccion": "chile",
+   "titular": "Odecu: ningún alimento de 12 malls chinos cumplió el rotulado",
+   "resumen": "Odecu evaluó 268 muestras de alimentos importados compradas en 12 locales de la Región Metropolitana. Según la ONG, ninguna cumplió todos los criterios de la pauta y 20,1% no tenía información en español.",
+   "publicado": "2026-12-17T09:55:20-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/consumidores/analizaron-alimentos-en-12-malls-chinos-ninguno-cumplio-con-la/2026-12-17/095520.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-bus-maule",
+   "seccion": "chile",
+   "titular": "Choque de un bus y un camión deja tres muertos en el Maule",
+   "resumen": "Tres ocupantes de un bus de Jetsur murieron y al menos 20 personas resultaron heridas tras chocar con un camión en la Ruta 5 Sur, en Retiro. El bus iba de La Unión a Santiago; el tránsito hacia el norte seguía suspendido.",
+   "publicado": "2026-12-17T07:03:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "Senapred informó tres heridos graves; la SIAT inve",
+     "url": "https://biobiochile.cl/noticias/nacional/region-del-maule/2026/12/17/tres-muertos-y-al-menos-20-heridos-deja-colision-entre-bus-y-camion-en-el-maule.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-alerta-calor",
+   "seccion": "chile",
+   "titular": "Meteorología alerta temperaturas de hasta 35°C en seis regiones",
+   "resumen": "El aviso cubre este jueves zonas de Antofagasta, Atacama, Coquimbo, Valparaíso, Metropolitana y O'Higgins. Las máximas más altas, de hasta 35°C, se esperan en la precordillera de Antofagasta y de Atacama.",
+   "publicado": "2026-12-17T06:14:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/17/hasta-35c-revisa-las-zonas-de-seis-regiones-que-tendran-altas-temperaturas-este-jueves.shtml"
+    }
+   ]
+  },
+  {
+   "id": "mu-bce-tasa",
+   "seccion": "mundo",
+   "titular": "El BCE sube la tasa de interés a 2,75%, tercera alza del año",
+   "resumen": "Christine Lagarde elevó la tasa a 2,75% en su penúltima reunión, la tercera alza de 2026, y dejó abiertas posibles subidas en 2027. El BCE aumentó sus previsiones de inflación, según El País.",
+   "publicado": "2026-12-17T12:18:16-03:00",
+   "destacada": 3,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País",
+     "nota": "",
+     "url": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html"
+    }
+   ]
+  },
+  {
+   "id": "mu-trump-epstein",
+   "seccion": "mundo",
+   "titular": "Trump veta la ley que obligaba a divulgar más archivos de Epstein",
+   "resumen": "Trump vetó el proyecto que obligaba al Departamento de Justicia a divulgar más archivos de Epstein, minutos antes de que rigiera sin su firma. La Cámara votará este jueves para intentar anular el veto, lo que exige dos tercios en ambas cámaras.",
+   "publicado": "2026-12-17T11:17:45-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País",
+     "nota": "",
+     "url": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html"
+    },
+    {
+     "medio": "BBC Mundo",
+     "nota": "",
+     "url": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "El proyecto se aprobó por 419 votos contra 4 en la",
+     "url": "https://www.cnnchile.com/pais/trump-veta-proyecto-ley-publicacion-nuevos-archivos-jeffrey-epstein/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/17/a-ultimo-minuto-trump-veta-la-ley-de-transparencia-que-iba-a-permitir-liberar-nuevos-archivos-epstein.shtml"
+    }
+   ]
+  },
+  {
+   "id": "mu-cpi-venezuela",
+   "seccion": "mundo",
+   "titular": "La CPI ordena arrestar a dos altos mandos militares venezolanos",
+   "resumen": "La CPI ordenó arrestar al general Iván Hernández Dala y al coronel Alexander Granko Arteaga por presuntos crímenes de lesa humanidad bajo el gobierno de Maduro. Según la Corte, formaron parte de un plan para erradicar a la oposición.",
+   "publicado": "2026-12-17T09:57:07-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BBC Mundo",
+     "nota": "",
+     "url": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "El País",
+     "nota": "Precisa que son las dos primeras órdenes de este t",
+     "url": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html"
+    }
+   ]
+  },
+  {
+   "id": "te-tiktok-multa",
+   "seccion": "tecnologia",
+   "titular": "La Unión Europea multa a TikTok con 1.910 millones de euros",
+   "resumen": "La Comisión Europea impuso la mayor multa bajo la Ley de Servicios Digitales: 1.910 millones de euros, por el diseño que calificó de adictivo. Pidió cambios en funciones como el scroll infinito y la reproducción automática, asociadas a un uso compulsivo.",
+   "publicado": "2026-12-17T12:14:50-03:00",
+   "destacada": 2,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Xataka",
+     "nota": "",
+     "url": "https://www.xataka.com/empresas-y-economia/comision-europea-multa-a-tiktok-1-910-millones-euros-diseno-adictivo-su-app"
+    },
+    {
+     "medio": "El País",
+     "nota": "Cifra la multa en 1.900 millones de euros.",
+     "url": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html"
+    },
+    {
+     "medio": "The Verge",
+     "nota": "La calcula en unos US$1.600 millones.",
+     "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features"
+    },
+    {
+     "medio": "TechCrunch",
+     "nota": "La expresa en unos US$2.000 millones.",
+     "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+    }
+   ]
+  },
+  {
+   "id": "te-spotify-archivos",
+   "seccion": "tecnologia",
+   "titular": "Spotify permitirá subir audio propio y oírlo en otros dispositivos",
+   "resumen": "La actualización, para cuentas gratuitas y Premium, permite subir audio a la nube y oírlo en otros dispositivos donde se usa Spotify. YouTube Music y Apple Music ya ofrecían acceso a bibliotecas personales, según TechCrunch.",
+   "publicado": "2026-12-17T12:41:55-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing"
+    },
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/"
+    }
+   ]
+  },
+  {
+   "id": "te-google-busqueda",
+   "seccion": "tecnologia",
+   "titular": "Google limita la búsqueda a quienes no inician sesión",
+   "resumen": "Usuarios sin sesión solo pueden ver las tres primeras páginas de resultados y luego deben identificarse, según The Verge. El medio lo confirmó con pruebas propias, a partir de un reporte de Search Engine Roundtable.",
+   "publicado": "2026-12-17T08:26:21-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in"
+    }
+   ]
+  },
+  {
+   "id": "te-canada-c22",
+   "seccion": "tecnologia",
+   "titular": "Canadá aprueba el proyecto C-22 de vigilancia en servicios digitales",
+   "resumen": "Según la Asociación Canadiense de Libertades Civiles, citada en Hacker News, la ley permite ordenar a servicios digitales que incorporen herramientas de vigilancia sin autorización judicial. La VPN Windscribe anunció que dejará el país.",
+   "publicado": "2026-12-17T11:24:52-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "OpenMedia",
+     "nota": "Calificó la aprobación como un error generacional.",
+     "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+    },
+    {
+     "medio": "Hacker News",
+     "nota": "",
+     "url": "https://news.ycombinator.com/item?id=50927980"
+    },
+    {
+     "medio": "Windscribe",
+     "nota": "Anuncia su salida de Canadá a raíz de la ley.",
+     "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+    }
+   ]
+  },
+  {
+   "id": "te-openai-anthropic",
+   "seccion": "tecnologia",
+   "titular": "Exinvestigadores acusan a OpenAI y Anthropic de bajar estándares de seguridad",
+   "resumen": "Declaraciones juradas de antiguos investigadores de OpenAI y Anthropic cuestionan si la presión comercial y la competencia debilitan el control interno de seguridad, según TechCrunch. Los testimonios apuntan también a incentivos económicos de los empleados.",
+   "publicado": "2026-12-16T21:21:58-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    }
+   ]
+  },
+  {
+   "id": "te-labs-seguridad",
+   "seccion": "tecnologia",
+   "titular": "Investigadores de seguridad piden más acceso para probar chatbots de IA",
+   "resumen": "Especialistas en seguridad de IA afirman que no pueden determinar si los chatbots son seguros para la salud mental de los usuarios sin más acceso de los laboratorios de frontera, según TechCrunch.",
+   "publicado": "2026-12-17T12:21:16-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    }
+   ]
+  },
+  {
+   "id": "pr-gtm-ia",
+   "seccion": "producto",
+   "titular": "Un ensayo plantea rediseñar la salida al mercado en vez de sumar IA",
+   "resumen": "El ensayo de Growth Unhinged sostiene que la mayoría de los equipos agrega inteligencia artificial a procesos antiguos. Contrasta ese enfoque con lo que, según el texto, hacen los equipos de mejor desempeño en su salida al mercado.",
+   "publicado": "2026-12-16T08:50:00-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Growth Unhinged",
+     "nota": "",
+     "url": "https://www.growthunhinged.com/p/self-driving-gtm"
+    }
+   ]
+  },
+  {
+   "id": "pr-higgsfield",
+   "seccion": "producto",
+   "titular": "El cofundador de Higgsfield explica el crecimiento de su negocio de video con IA",
+   "resumen": "En una entrevista con TechCrunch, un cofundador de Higgsfield cuenta qué impulsa el crecimiento de la startup y cómo busca adelantarse a competidores en video generado por IA.",
+   "publicado": "2026-12-17T01:53:24-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+    }
+   ]
+  },
+  {
+   "id": "fi-bci-opa",
+   "seccion": "fintech",
+   "titular": "Bci Group lanza una OPA para canjear acciones del banco por el holding",
+   "resumen": "La oferta, vigente hasta el 14 de enero de 2027, canjea una acción de Bci Group por cada acción del banco, sin pago en dinero, y exige al menos 85% del capital. El holding agrupará bancos en Chile, Perú y Florida.",
+   "publicado": "2026-12-14T17:21:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "La oferta parte el 16 de diciembre y busca llegar ",
+     "url": "https://chocale.cl/2026/12/bci-group-lanzara-opa-para-que-accionistas-del-banco-canjeen-sus-acciones-por-las-del-nuevo-holding/"
+    }
+   ]
+  },
+  {
+   "id": "fi-agentes-bancos",
+   "seccion": "fintech",
+   "titular": "Bancos de EE.UU. limitan su responsabilidad si un agente de IA usa la cuenta",
+   "resumen": "Citibank, Bank of America y JPMorgan Chase advirtieron a sus clientes que, si dan a un agente de IA acceso a la cuenta, el banco no se hará cargo. Las entidades están agregando esa limitación a sus políticas, según The Verge.",
+   "publicado": "2026-12-17T10:30:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+    }
+   ]
+  },
+  {
+   "id": "fi-robinhood-occ",
+   "seccion": "fintech",
+   "titular": "Robinhood pide un estatuto de banco fiduciario nacional en Estados Unidos",
+   "resumen": "La aplicación de inversiones pidió a la Oficina del Contralor de la Moneda crear un banco fiduciario nacional, ligado a la custodia de criptoactivos. Finextra la describe como la última fintech en presentar esa solicitud.",
+   "publicado": "2026-12-17T11:21:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/newsarticle/48911/robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  },
+  {
+   "id": "fi-paystand-usdb",
+   "seccion": "fintech",
+   "titular": "Paystand lanza una cuenta operativa con su stablecoin USDb para empresas",
+   "resumen": "La red de pagos B2B lanzó una cuenta operativa respaldada por su stablecoin USDb para más de 1.000 empresas. Esas compañías mueven más de US$10.000 millones al año, según el anuncio recogido por Finextra.",
+   "publicado": "2026-12-17T10:27:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/pressarticle/112000/paystand-unlocks-commercial-stablecoin-adoption-across-b2b-payment-network?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  },
+  {
+   "id": "fi-visa-agentic",
+   "seccion": "fintech",
+   "titular": "Visa extiende el programa Agentic Ready a la región CEMEA",
+   "resumen": "Visa amplió el programa Visa Agentic Ready al ecosistema de aceptación en Europa Central y del Este, Medio Oriente y África, según Finextra.",
+   "publicado": "2026-12-17T10:24:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/pressarticle/111999/visa-agentic-ready-programme-across-cemea?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  }
+ ]
+}
