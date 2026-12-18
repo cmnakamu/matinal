@@ -1,0 +1,491 @@
+{
+ "fecha": "2026-12-18",
+ "edicion": 5,
+ "generado": "2026-12-18T12:52:01-03:00",
+ "excluidas": {
+  "opinion": 21
+ },
+ "avisos": [
+  "The Beautiful Mess no respondió",
+  "Fintech Business Weekly no respondió"
+ ],
+ "noticias": [
+  {
+   "id": "cl-kast-gabinete",
+   "seccion": "chile",
+   "titular": "Kast nombra a Schalper, Ramírez y Rincón en su cuarto cambio de gabinete",
+   "resumen": "El presidente José Antonio Kast concretó su cuarto ajuste ministerial en nueve meses: Schalper asumió Trabajo, Ramírez Energía y Rincón Economía, mientras Mas quedó solo en Minería. Kast afirmó que el cambio no busca alterar el rumbo.",
+   "publicado": "2026-12-18T11:48:01-03:00",
+   "destacada": 1,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "Schalper reemplaza a Tomás Rau en Trabajo y Ramíre",
+     "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/diego-schalper-y-guillermo-ramirez-nuevos-ministros-de-trabajo-y-energia/2026-12-18/081954.html"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "Rincón deja Energía y asume Economía; Daniel Mas q",
+     "url": "https://www.cooperativa.cl/noticias/pais/politica/ximena-rincon-asume-como-ministra-de-economia-fomento-y-turismo/2026-12-18/082501.html"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "Kast dijo que el ajuste no es para cambiar el rumb",
+     "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/no-es-para-cambiar-el-rumbo-sino-para-recorrerlo-mejor-dijo-kast/2026-12-18/094147.html"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "Schalper mencionó el temor a la inteligencia artif",
+     "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/schalper-asume-entre-sus-primeros-desafios-el-temor-al-flagelo-de-la/2026-12-18/095340.html"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "Ramírez agradeció a parlamentarios republicanos en",
+     "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/guillermo-ramirez-agradecio-a-los-amigos-republicanos-en-medio-del/2026-12-18/101840.html"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/el-cuarto-cambio-de-gabinete-de-kast/2026-12-18/084504.html"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "Vicente Bruna, secretario general republicano, dij",
+     "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/el-cambio-de-gabinete-con-que-kast-amarra-a-chile-vamos-y-calla-a/2026-12-18/075117.html"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "",
+     "url": "https://www.ex-ante.cl/politica/kast-rincon-ramirez-schalper-gabinete/"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "Kast respondió al malestar de Republicanos por la ",
+     "url": "https://www.ex-ante.cl/politica/mensaje-kast-republicanos-gabinete/"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "Plantea que Quiroz queda rodeado de políticos con ",
+     "url": "https://www.ex-ante.cl/politica/gabinete-quiroz-queda-rodeado-politicos/"
+    },
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/chile/2026-12-18/kast-realiza-su-cuarto-cambio-de-gabinete-en-nueve-meses-entran-dos-politicos-de-la-derecha-tradicional-al-equipo-economico.html"
+    },
+    {
+     "medio": "El País América",
+     "nota": "Precisa que Schalper hereda una desocupación de 10",
+     "url": "https://elpais.com/chile/2026-12-18/diego-schalper-llega-al-ministerio-del-trabajo-con-el-desafio-del-millon-de-desempleados.html"
+    },
+    {
+     "medio": "El País América",
+     "nota": "Kast le encargó a Rincón que la reactivación se no",
+     "url": "https://elpais.com/chile/2026-12-18/ximena-rincon-una-politica-con-experiencia-y-de-pasado-en-la-centroizquierda-llega-al-ministerio-de-economia-de-kast.html"
+    },
+    {
+     "medio": "El País América",
+     "nota": "Kast dijo que es el gobierno de todos los chilenos",
+     "url": "https://elpais.com/chile/2026-12-18/el-presidente-kast-pide-a-su-gabinete-terreno-resultados-y-humildad-y-le-raya-la-cancha-a-republicanos-este-es-el-gobierno-de-todos-los-chilenos-no-de-uno-u-otro-partido.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/18/en-vivo-kast-realiza-su-cuarto-cambio-de-gabinete-en-menos-de-9-meses-de-gobierno.shtml"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Kast dijo que este año Chile podría tener la produ",
+     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/18/kast-ordena-a-daniel-mas-que-enfrente-la-produccion-de-cobre-mas-baja-en-dos-decadas.shtml"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "Kast fijó como prioridades de 2027 más trabajo, má",
+     "url": "https://www.cnnchile.com/pais/podemos-y-queremos-hacer-mejor-las-cosas-presidente-kast-aborda-las-prioridades-del-gobierno-tras-el-cuarto-cambio-de-gabinete-de-su-mandato/"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "",
+     "url": "https://www.cnnchile.com/pais/diego-schalper-asume-ministro-trabajo-reemplazo-tomas-rau/"
+    },
+    {
+     "medio": "24 Horas",
+     "nota": "",
+     "url": "https://www.24horas.cl/actualidad/politica/-cambio-gabinete-gobierno-kast"
+    }
+   ]
+  },
+  {
+   "id": "cl-kast-empleo",
+   "seccion": "chile",
+   "titular": "Kast anuncia hasta $550 mil millones en subsidios y un bono por hijo",
+   "resumen": "Kast anunció hasta $550 mil millones adicionales para subsidios al empleo, con la cesantía en 10%. Según BioBioChile, el bono por hijo sería de $50 mil y subiría a $100 mil si el padre o la madre lleva más de seis meses cesante.",
+   "publicado": "2026-12-18T10:42:19-03:00",
+   "destacada": 2,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "El bono queda condicionado a la situación laboral ",
+     "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/kast-anuncio-agenda-laboral-y-social-para-enfrentar-la-recesion-y-el/2026-12-18/085058.html"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "Cifra el paquete en US$540 millones y el bono en h",
+     "url": "https://www.ex-ante.cl/negocios/cambio-gabinete-gobierno-desempleo-kast/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Habla de más de un millón de personas desempleadas",
+     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/18/kast-anuncia-proyecto-de-nuevo-bono-por-nino-de-hasta-100-mil-en-caso-de-padres-cesantes.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-tornado-puerto-montt",
+   "seccion": "chile",
+   "titular": "Tornado en Puerto Montt deja 81 viviendas dañadas y alerta roja",
+   "resumen": "La DMC clasificó el tornado del jueves en Puerto Montt como EF-0, con vientos de 105 a 137 km/h, según BioBioChile. El balance subió a 81 viviendas dañadas, dos destruidas y tres lesionados; Senapred mantiene alerta roja y el Ejército apoya el despeje.",
+   "publicado": "2026-12-18T12:11:20-03:00",
+   "destacada": 3,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "Reporta más de 70 familias damnificadas y la gesti",
+     "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/ejercito-colabora-con-damnificados-del-tornado-de-puerto-montt/2026-12-18/121120.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Detalla bonos de entre $350 mil y $1,5 millones, a",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/18/vientos-de-137-km-h-lesionados-y-viviendas-destruidas-lo-que-se-sabe-del-tornado-en-puerto-montt.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-sismo-japon-tsunami",
+   "seccion": "chile",
+   "titular": "Sismo 7,2 en Japón: SHOA descarta tsunami en las costas de Chile",
+   "resumen": "Un sismo de magnitud 7,2 se registró a las 9:55 frente a Kushiro, a 285 kilómetros al este, informaron Senapred y el SHOA. Ambos organismos indicaron que el movimiento no reúne condiciones para generar un tsunami en Chile.",
+   "publicado": "2026-12-18T10:50:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "CNN Chile",
+     "nota": "",
+     "url": "https://www.cnnchile.com/pais/terremoto-de-magnitud-72-sacude-el-norte-de-japon/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "La Agencia Meteorológica de Japón no emitió alerta",
+     "url": "https://www.biobiochile.cl/noticias/internacional/asia/2026/12/18/terremoto-magnitud-72-sacude-japon-shoa-descarta-tsunami-para-las-costas-de-chile.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-poduje-querella",
+   "seccion": "chile",
+   "titular": "Poduje objeta querella por obras paralizadas en El Olivar",
+   "resumen": "El exministro de Vivienda Iván Poduje dijo que la querella en su contra, ligada a la paralización de obras en El Olivar, no se ajusta a lo ocurrido. La PDI allanó su domicilio y dependencias del ministerio en Valparaíso.",
+   "publicado": "2026-12-17T22:45:01-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "La acción la presentó Social Arquitectura Limitada",
+     "url": "https://www.cooperativa.cl/noticias/pais/judicial/poduje-objeto-querella-en-su-contra-no-se-ajusta-a-lo-que-ocurrio/2026-12-17/224501.html"
+    }
+   ]
+  },
+  {
+   "id": "mu-epstein-veto",
+   "seccion": "mundo",
+   "titular": "El Congreso de EE.UU. anula el veto de Trump a los archivos de Epstein",
+   "resumen": "El Congreso de Estados Unidos anuló el veto de Donald Trump a la ley que ordena publicar más archivos del caso Epstein. Trump dijo que no tiene nada que ocultar, tras argumentar que el proyecto ponía en riesgo la privacidad de las víctimas.",
+   "publicado": "2026-12-18T06:25:04-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BBC Mundo",
+     "nota": "",
+     "url": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "BBC Mundo",
+     "nota": "Explica qué ordena la ley y por qué Trump intentó ",
+     "url": "https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "mu-japon-defensa",
+   "seccion": "mundo",
+   "titular": "Japón eleva el gasto en defensa y abre la puerta a submarinos nucleares",
+   "resumen": "El gobierno de Japón elevó el gasto en defensa y modificó sus políticas para permitir la adquisición de submarinos de propulsión nuclear, según El País. Pekín y Pyongyang habían advertido contra ese cambio.",
+   "publicado": "2026-12-18T10:36:09-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/internacional/2026-12-18/japon-eleva-el-gasto-en-defensa-y-abre-la-puerta-a-adquirir-submarinos-de-propulsion-nuclear.html"
+    }
+   ]
+  },
+  {
+   "id": "mu-ucrania-ue",
+   "seccion": "mundo",
+   "titular": "Ucrania y Moldavia abren la fase final de su negociación con la UE",
+   "resumen": "La Unión Europea abrió con Ucrania y Moldavia los dos bloques que faltaban en la negociación de adhesión, y así quedan abiertos los seis grupos. Moldavia aspira a cerrar la negociación a inicios de 2028 y Ucrania a fines de ese año, según BioBioChile.",
+   "publicado": "2026-12-18T09:41:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "Los bloques abiertos cubren energía, transporte, a",
+     "url": "https://www.biobiochile.cl/noticias/internacional/europa/2026/12/18/ucrania-y-moldavia-entran-en-la-fase-final-de-negociacion-para-incorporarse-a-la-union-europea.shtml"
+    }
+   ]
+  },
+  {
+   "id": "te-mistral-5",
+   "seccion": "tecnologia",
+   "titular": "Mistral presenta dos modelos abiertos y apunta a la IA china",
+   "resumen": "La startup francesa Mistral publicó dos modelos abiertos, más pequeños, que según la empresa rivalizan en rendimiento y eficiencia con competidores chinos. TechCrunch informó que busca disputar el liderazgo de la IA abierta.",
+   "publicado": "2026-12-17T15:33:57-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+     "medio": "Hacker News",
+     "nota": "",
+     "url": "https://mistral.ai/news/mistral-5/"
+    }
+   ]
+  },
+  {
+   "id": "te-lutnick-chips",
+   "seccion": "tecnologia",
+   "titular": "EE.UU. exigirá que los chips exportados se inutilicen si llegan a China",
+   "resumen": "Howard Lutnick dijo que exigirá inutilizar con software los chips y GPU de exportación controlada si llegan a China u otros destinos prohibidos. También respaldó a Jensen Huang y dijo no conocer un riesgo de seguridad nacional atribuible al CEO de Nvidia.",
+   "publicado": "2026-12-17T17:52:29-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    },
+    {
+     "medio": "TechCrunch",
+     "nota": "Lutnick dijo ante el Senado que no conoce una form",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+    }
+   ]
+  },
+  {
+   "id": "te-1password-autofill",
+   "seccion": "tecnologia",
+   "titular": "1Password filtró nombre, correo y parte del número de tarjeta",
+   "resumen": "Terra Security reportó que el autocompletado de 1Password filtró nombre, correo y dígitos parciales de tarjeta.",
+   "publicado": "2026-12-17T14:43:42-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Hacker News",
+     "nota": "",
+     "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+    }
+   ]
+  },
+  {
+   "id": "te-alemania-ip",
+   "seccion": "tecnologia",
+   "titular": "El Bundestag alemán aprueba la retención de direcciones IP por los ISP",
+   "resumen": "El Bundestag aprobó la retención de direcciones IP por parte de los proveedores de internet, de acuerdo con el archivo oficial de la cámara.",
+   "publicado": "2026-12-18T08:30:32-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Hacker News",
+     "nota": "",
+     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
+    }
+   ]
+  },
+  {
+   "id": "te-lovable-nativas",
+   "seccion": "tecnologia",
+   "titular": "Lovable permite crear aplicaciones nativas para iOS y Android",
+   "resumen": "La plataforma Lovable, que genera aplicaciones con instrucciones en lenguaje natural, ahora permite crear apps nativas para iOS y Android. Según TechCrunch, también ayuda a probarlas y enviarlas a las tiendas de Apple y Google.",
+   "publicado": "2026-12-17T15:09:35-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+    }
+   ]
+  },
+  {
+   "id": "te-ram-reacondicionada",
+   "seccion": "tecnologia",
+   "titular": "Counterpoint proyecta 50 millones de celulares con RAM reacondicionada en 2027",
+   "resumen": "Según Counterpoint, citado por Xataka, los envíos de smartphones con memoria reacondicionada pasarían de cerca de 20 millones en 2026 a más de 50 millones en 2027.",
+   "publicado": "2026-12-18T11:31:17-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Xataka",
+     "nota": "",
+     "url": "https://www.xataka.com/moviles/50-millones-moviles-tendran-ram-reacondicionada-2027-sabes-que"
+    }
+   ]
+  },
+  {
+   "id": "pr-benchmarks-ia",
+   "seccion": "producto",
+   "titular": "Un análisis revisa los límites de los benchmarks de modelos de IA",
+   "resumen": "Un ensayo en hamel.dev argumenta que los benchmarks de modelos de IA pueden funcionar como estadísticas engañosas. La pieza circuló este viernes en Hacker News.",
+   "publicado": "2026-12-18T05:44:07-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Hacker News",
+     "nota": "",
+     "url": "https://hamel.dev/blog/posts/benchmarks/"
+    }
+   ]
+  },
+  {
+   "id": "pr-privacidad-tv",
+   "seccion": "producto",
+   "titular": "The Verge revisa qué datos recogen los televisores sobre la audiencia",
+   "resumen": "The Verge publicó un ensayo sobre qué hacen los televisores con los datos de la audiencia. Afirma que 2026 tuvo la mayor discusión de privacidad del rubro en una década, desde el acuerdo de Vizio en 2017.",
+   "publicado": "2026-12-18T09:00:00-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying"
+    }
+   ]
+  },
+  {
+   "id": "pr-anthropic-empleo",
+   "seccion": "producto",
+   "titular": "Investigador de Anthropic advierte que la IA puede dejar obsoletas a las personas",
+   "resumen": "Xataka recoge la advertencia de un investigador de Anthropic: si no se frena la IA, los seres humanos quedarán obsoletos. El artículo la vincula al temor de programadores a perder su trabajo.",
+   "publicado": "2026-12-18T10:07:00-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Xataka",
+     "nota": "",
+     "url": "https://www.xataka.com/empresas-y-economia/no-frenamos-ia-seres-humanos-quedaran-obsoletos-investigador-anthropic-advierte-futuro-empleo"
+    }
+   ]
+  },
+  {
+   "id": "fi-block-cashapp",
+   "seccion": "fintech",
+   "titular": "Block acuerda pagar US$964 millones por fallas antilavado de Cash App",
+   "resumen": "Block acordó pagar US$964 millones al Departamento de Justicia de EE.UU. por acusaciones de que Cash App incumplió la Ley de Secreto Bancario. Finextra informa que la acusación apunta a no mantener, de forma deliberada, un programa eficaz contra el lavado.",
+   "publicado": "2026-12-18T12:18:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/newsarticle/48917/block-agrees-964m-settlement-over-cash-app-aml-failures?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  },
+  {
+   "id": "fi-equifax-fca",
+   "seccion": "fintech",
+   "titular": "La FCA multa a Equifax con £781.000 por el manejo de datos de crédito",
+   "resumen": "La FCA del Reino Unido multó a Equifax con 781.000 libras por dar a una firma extranjera no regulada acceso a datos de crédito de consumidores británicos.",
+   "publicado": "2026-12-18T12:32:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/newsarticle/48918/fca-fines-equifax-for-failing-to-protect-consumer-credit-data?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  },
+  {
+   "id": "fi-motai-ronda",
+   "seccion": "fintech",
+   "titular": "La colombiana Motai levanta US$110 millones en equity y deuda",
+   "resumen": "Motai, startup colombiana de compraventa y financiamiento de motos, levantó US$110 millones entre equity y deuda en una ronda semilla, según LatamList.",
+   "publicado": "2026-12-18T12:36:56-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "LatamList",
+     "nota": "",
+     "url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/"
+    }
+   ]
+  },
+  {
+   "id": "fi-mesh-aurex",
+   "seccion": "fintech",
+   "titular": "Mesh compra la fintech brasileña Aurex Capital para crecer en la región",
+   "resumen": "Mesh, red de pagos con criptoactivos, compró la fintech brasileña Aurex Capital para ampliar su operación en América Latina, informó LatamList.",
+   "publicado": "2026-12-14T15:53:06-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "LatamList",
+     "nota": "",
+     "url": "https://latamlist.com/mesh-acquires-brazilian-fintech-aurex-capital/"
+    }
+   ]
+  },
+  {
+   "id": "fi-cmf-apps",
+   "seccion": "fintech",
+   "titular": "La CMF denuncia 12 apps de crédito online por presunta estafa y usura",
+   "resumen": "La CMF denunció penalmente a responsables de 12 aplicaciones de crédito no reguladas por presuntos delitos de estafa, usura y extorsión, informó Chócale. También alertó sobre dos entidades que exigirían pagos anticipados sin entregar el préstamo.",
+   "publicado": "2026-12-12T11:54:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "Las alertas adicionales apuntan a banripleyasesori",
+     "url": "https://chocale.cl/2026/12/cmf-alerto-y-denuncio-a-entidades-que-ofrecen-creditos-online-por-presuntos-delitos-de-estafa-usura-y-extorsion/"
+    }
+   ]
+  }
+ ]
+}
