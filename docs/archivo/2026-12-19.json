@@ -1,0 +1,394 @@
+{
+ "fecha": "2026-12-19",
+ "edicion": 6,
+ "generado": "2026-12-19T12:07:46-03:00",
+ "excluidas": {
+  "opinion": 17
+ },
+ "avisos": [
+  "The Beautiful Mess no respondió",
+  "Fintech Business Weekly no respondió"
+ ],
+ "noticias": [
+  {
+   "id": "cl-bronces-descarga",
+   "seccion": "chile",
+   "titular": "SMA pide paralizar Los Bronces tras nueva descarga al estero San Francisco",
+   "resumen": "Senapred informó a las 04:00 una descarga de solución rica en metales, de unos 340 litros por segundo, al estero San Francisco, afluente del Mapocho. La SMA pidió autorización judicial para paralizar la faena; alcaldes de Lo Barnechea y Las Condes exigen el cierre.",
+   "publicado": "2026-12-19T11:08:00-03:00",
+   "destacada": 1,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "Senapred reportó una falla en la planta de neutral",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/anglo-american-volvio-a-descargar-material-peligroso-a-afluente-del/2026-12-19/080124.html"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "alcaldes de Lo Barnechea y Las Condes exigen paral",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alcalde-de-lo-barnechea-exigio-intervenir-los-bronces-tras/2026-12-19/102930.html"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "",
+     "url": "https://www.ex-ante.cl/nacional/piden-paralizar-anglo-american-los-bronces/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "el delegado presidencial se reunirá con alcaldes; ",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/19/fantasma-del-racionamiento-de-agua-gobierno-y-alcaldes-analizan-peligro-de-derrames-en-el-mapocho.shtml"
+    },
+    {
+     "medio": "24 Horas",
+     "nota": "la minera enfrenta tres cargos y multas de hasta U",
+     "url": "https://www.24horas.cl/actualidad/nacional/sma-solicita-paralizar-faena-anglo-american-los-bronces-nueva-descarga"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "el superintendente dijo que la empresa no ha contr",
+     "url": "https://www.cnnchile.com/pais/sma-pide-suspender-operaciones-de-minera-los-bronces-tras-nueva-descarga-al-estero-san-francisco/"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "la alcaldesa de Las Condes dijo que el líquido no ",
+     "url": "https://www.cnnchile.com/pais/estamos-estudiando-querellas-penales-alcaldesa-de-las-condes-anuncia-acciones-contra-anglo-american/"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "Sernageomin adelantó la fiscalización prevista par",
+     "url": "https://www.cnnchile.com/pais/senapred-alerta-por-nuevo-derrame-de-material-peligroso-de-anglo-american-en-afluente-del-rio-mapocho/"
+    }
+   ]
+  },
+  {
+   "id": "cl-megaincendio-condenas",
+   "seccion": "chile",
+   "titular": "Justicia condena a hasta 38 años a autores del megaincendio",
+   "resumen": "La justicia fijó penas de entre 20 y 38 años a los autores materiales del megaincendio de Valparaíso de 2024, que dejó más de 130 muertos. El abogado de 65 familias dijo que valoran las condenas, pero piden avanzar hacia los autores intelectuales.",
+   "publicado": "2026-12-19T08:33:00-03:00",
+   "destacada": 2,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "víctimas piden llegar a los autores intelectuales",
+     "url": "https://www.cooperativa.cl/noticias/pais/judicial/megaincendio-victimas-valoran-condenas-pero-piden-avanzar-hacia-los/2026-12-19/083300.html"
+    },
+    {
+     "medio": "BBC Mundo",
+     "nota": "las penas son para siete bomberos y funcionarios f",
+     "url": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "cl-kast-cuarto-gabinete",
+   "seccion": "chile",
+   "titular": "Kast concreta su cuarto cambio de gabinete y ratifica a Quiroz",
+   "resumen": "Diego Schalper asumió Trabajo, Guillermo Ramírez Energía y Ximena Rincón Economía, que se separó de Minería. El vocero Gonzalo Arenas dijo que Jorge Quiroz mantiene la confianza del Presidente y que no hay un giro en la política económica.",
+   "publicado": "2026-12-18T19:11:33-03:00",
+   "destacada": 3,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "Arenas dijo que Quiroz mantiene la confianza del P",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/18/quiroz-mantiene-la-confianza-de-kast-gobierno-descarta-giro-economico-tras-la-salida-de-rau.shtml"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Kast dejó a Daniel Mas solo en Minería por la caíd",
+     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/18/kast-ordena-a-daniel-mas-que-enfrente-la-produccion-de-cobre-mas-baja-en-dos-decadas.shtml"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "Schalper tomó distancia de la meta de desempleo de",
+     "url": "https://www.ex-ante.cl/politica/schalper-debut-tensiones-quiroz/"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "el discurso de juramento incluyó una autocrítica d",
+     "url": "https://www.ex-ante.cl/politica/kast-autocritica-rumbo-marcan-gabinete/"
+    }
+   ]
+  },
+  {
+   "id": "cl-kast-gabinete-enero",
+   "seccion": "chile",
+   "titular": "Gobierno anticipa otro ajuste de gabinete para enero",
+   "resumen": "En el Gobierno afirman que el próximo cambio será en enero, con dos movimientos casi definidos: la salida de la ministra de Ciencia, Lincolao, y un ministro propio para el MOP, según Ex-Ante.",
+   "publicado": "2026-12-19T10:03:31-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Ex-Ante",
+     "nota": "",
+     "url": "https://www.ex-ante.cl/politica/kast-nuevo-cambio-gabinete-lincolao-mop/"
+    }
+   ]
+  },
+  {
+   "id": "cl-tornados-puerto-montt",
+   "seccion": "chile",
+   "titular": "Alcalde de Puerto Montt pedirá una política nacional de tornados",
+   "resumen": "El alcalde Rodrigo Wainraihgt anunció que el lunes pedirá al Gobierno elaborar una Política Nacional de Tornados, tras el fenómeno del jueves que dejó 81 casas afectadas y varias personas lesionadas.",
+   "publicado": "2026-12-19T10:14:20-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/alcalde-de-puerto-montt-solicitara-al-gobierno-una-politica-nacional-de/2026-12-19/101420.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-incendio-la-cruz",
+   "seccion": "chile",
+   "titular": "Incendio en La Cruz deja cinco viviendas afectadas y alerta roja",
+   "resumen": "Senapred mantiene alerta roja en La Cruz por un incendio que consumió unas cinco hectáreas. El municipio informó cinco viviendas siniestradas y 13 familias afectadas, y señaló que la emergencia está contenida.",
+   "publicado": "2026-12-19T09:30:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "anoche se pidió evacuar la población 28 de Marzo",
+     "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/incendios-forestales/la-cruz-solicitan-evacuar-poblacion-28-de-marzo-por-incendio-forestal/2026-12-18/234246.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "el municipio reportó cinco viviendas siniestradas ",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/19/continua-combate-aereo-y-terrestre-de-incendio-forestal-en-la-cruz-emergencia-esta-contenida.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-danstar-malvinas",
+   "seccion": "chile",
+   "titular": "Cancillería prepara un plan B ante zarpe del Danstar a Malvinas",
+   "resumen": "Ex-Ante informa de gestiones reservadas de Cancillería ante el próximo zarpe del buque Danstar hacia las Malvinas. Tras conversaciones entre Francisco Pérez Mackenna y el canciller argentino Pablo Quirno, el Gobierno maneja un plan B.",
+   "publicado": "2026-12-19T09:33:44-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Ex-Ante",
+     "nota": "",
+     "url": "https://www.ex-ante.cl/politica/danstar-plan-b-zarpe-malvinas/"
+    }
+   ]
+  },
+  {
+   "id": "cl-sindicato-fadechi",
+   "seccion": "chile",
+   "titular": "Prisión preventiva para la cúpula del sindicato de faeneros",
+   "resumen": "El Juzgado de Garantía de Lota decretó prisión preventiva contra Robinson Romero, presidente de Fadechi, y otros dos dirigentes, imputados por asociación criminal. La causa involucra a 23 personas.",
+   "publicado": "2026-12-18T21:46:12-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/judicial/prision-preventiva-para-los-lideres-del-sindicato-mafioso-en-el-biobio/2026-12-18/214612.html"
+    }
+   ]
+  },
+  {
+   "id": "mu-ecuador-el-nino",
+   "seccion": "mundo",
+   "titular": "Lluvias ligadas a El Niño dejan al menos 11 muertos en Ecuador",
+   "resumen": "Al menos 11 personas murieron y 12 están desaparecidas en Manabí por lluvias asociadas a El Niño; nueve de las muertes fueron en San Vicente, informaron bomberos y la Secretaría de Riesgos. Ecuador está en emergencia nacional desde la semana pasada.",
+   "publicado": "2026-12-19T08:40:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "24 Horas",
+     "nota": "",
+     "url": "https://www.24horas.cl/internacional/deutsche-welle/al-menos-11-muertos-dejan-inundaciones-asociadas-a-el-nino-en-ecuador"
+    }
+   ]
+  },
+  {
+   "id": "mu-delcy-inmunidad",
+   "seccion": "mundo",
+   "titular": "Juez de EE.UU. reconoce inmunidad de Delcy Rodríguez",
+   "resumen": "Un juez de Estados Unidos reconoció la inmunidad de Delcy Rodríguez y desestimó una demanda por torturas, informó El País. La decisión llega un día después de que Nicolás Maduro pidiera esa condición para no ser juzgado en Nueva York.",
+   "publicado": "2026-12-19T07:12:12-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/internacional/2026-12-19/un-juez-de-ee-uu-reconoce-la-inmunidad-de-delcy-rodriguez-y-desestima-una-demanda-por-torturas.html"
+    }
+   ]
+  },
+  {
+   "id": "mu-epstein-archivos",
+   "seccion": "mundo",
+   "titular": "Víctimas de Epstein demandan a Justicia de EE.UU. por los archivos",
+   "resumen": "Varias víctimas demandaron al Departamento de Justicia por la gestión de los archivos, horas después de que el Congreso anulara el veto de Trump a una ley que obliga a divulgar más documentos. La Cámara votó 415 a 5 y el Senado 98 a 1.",
+   "publicado": "2026-12-18T22:00:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "CNN Chile",
+     "nota": "",
+     "url": "https://www.cnnchile.com/mundo/victimas-de-jeffrey-epstein-demandan-a-justicia-de-ee-uu-por-manejo-de-archivos-tras-anulacion-del-veto-de-donald-trump/"
+    }
+   ]
+  },
+  {
+   "id": "tec-chatgpt-video",
+   "seccion": "tecnologia",
+   "titular": "OpenAI incorpora chat de video en vivo a ChatGPT",
+   "resumen": "OpenAI sumó video en vivo a ChatGPT: el usuario puede mostrar con la cámara del teléfono lo que tiene alrededor y recibir respuestas según lo que el sistema está viendo, informó TechCrunch.",
+   "publicado": "2026-12-18T13:00:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    }
+   ]
+  },
+  {
+   "id": "tec-skydive-windows",
+   "seccion": "tecnologia",
+   "titular": "El control por voz Skydive de ChatGPT llega a Windows",
+   "resumen": "OpenAI habilitó Skydive, su modo de control por voz del computador, en la app de escritorio de ChatGPT para Windows. También abrió el acceso, al menos de forma temporal, a planes más económicos que el Pro.",
+   "publicado": "2026-12-18T20:04:08-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    }
+   ]
+  },
+  {
+   "id": "tec-reverse-acquihires",
+   "seccion": "tecnologia",
+   "titular": "FTC y Departamento de Justicia revisarán los reverse acquihires",
+   "resumen": "La FTC y el Departamento de Justicia de EE.UU. indicaron que los acuerdos en que una firma adquiere talento y tecnología de otra deben notificarse para revisión antimonopolio. Esos pactos se han vuelto frecuentes en IA.",
+   "publicado": "2026-12-18T19:37:33-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    }
+   ]
+  },
+  {
+   "id": "tec-oddness-ronda",
+   "seccion": "tecnologia",
+   "titular": "Startup chilena Oddness levanta US$1,8 millones para expandirse",
+   "resumen": "La startup chilena de logística Oddness recaudó US$1,8 millones en una ronda Pre-Serie A liderada por Kamay Ventures, para crecer en América Latina, informó LatamList.",
+   "publicado": "2026-12-18T12:55:28-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "LatamList",
+     "nota": "",
+     "url": "https://latamlist.com/oddness-raises-1-8m-to-expand-across-latin-america/"
+    }
+   ]
+  },
+  {
+   "id": "fi-tenpo-neobanco",
+   "seccion": "fintech",
+   "titular": "Tenpo inicia operaciones como el primer neobanco de Chile",
+   "resumen": "Tenpo, del grupo Credicorp, comenzó a operar como banco digital, con cuenta corriente, tarjeta de crédito, créditos de consumo y depósitos a plazo en su app. Sus más de 2,8 millones de clientes se incorporarán de forma gradual.",
+   "publicado": "2026-12-17T16:00:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "",
+     "url": "https://chocale.cl/2026/12/tenpo-inicio-operaciones-como-el-primer-neobanco-del-pais/"
+    }
+   ]
+  },
+  {
+   "id": "fi-khipu-more",
+   "seccion": "fintech",
+   "titular": "Khipu lanza un conector para que la IA ordene las finanzas",
+   "resumen": "Khipu presentó Khipu More, que permite a asistentes como ChatGPT o Claude usar, con permiso del usuario, datos de bancos, Previred y el SII. La herramienta está en alfa, antes de Finanzas Abiertas, previstas para julio de 2027.",
+   "publicado": "2026-12-17T10:21:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "",
+     "url": "https://chocale.cl/2026/12/khipu-lanza-conector-para-que-la-ia-ordene-las-finanzas/"
+    }
+   ]
+  },
+  {
+   "id": "fi-visa-transbank-agentic",
+   "seccion": "fintech",
+   "titular": "Visa y Transbank preparan comercios para pagos iniciados por IA",
+   "resumen": "Visa amplió en Chile, junto a Transbank, el programa Agentic Ready, para que comercios procesen compras hechas por agentes de inteligencia artificial, incluida la búsqueda, el pago y la posventa.",
+   "publicado": "2026-12-15T10:01:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "el medio indica que el contenido es presentado por",
+     "url": "https://chocale.cl/2026/12/visa-y-transbank-preparar-a-los-comercios-para-los-pagos-agenticos/"
+    }
+   ]
+  },
+  {
+   "id": "fi-cmf-finanzas-abiertas",
+   "seccion": "fintech",
+   "titular": "La CMF descarta nuevas postergaciones de Finanzas Abiertas",
+   "resumen": "Catherine Tornel, presidenta de la CMF, dijo en una entrevista que el Sistema de Finanzas Abiertas debe partir el 1 de julio de 2027 y que no habrá nuevas postergaciones. Citó desafíos de educación, seguridad y costos.",
+   "publicado": "2026-12-18T08:05:00-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "entrevista en el podcast Mi Billetera",
+     "url": "https://chocale.cl/2026/12/catherine-tornel-presidenta-cmf-entrevista/"
+    }
+   ]
+  },
+  {
+   "id": "fi-fonder-tesoreria",
+   "seccion": "fintech",
+   "titular": "Fintech argentina Fonder levanta US$500 mil para tesorería",
+   "resumen": "Fonder recaudó US$500.000 en una ronda pre-semilla respaldada por Plug and Play, Natan VC y Latitud, para automatizar la gestión de tesorería, informó LatamList.",
+   "publicado": "2026-12-18T14:14:40-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "LatamList",
+     "nota": "",
+     "url": "https://latamlist.com/fonder-raises-500k-to-automate-treasury-management/"
+    }
+   ]
+  }
+ ]
+}
