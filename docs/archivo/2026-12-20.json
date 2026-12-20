@@ -1,0 +1,499 @@
+{
+ "fecha": "2026-12-20",
+ "edicion": 7,
+ "generado": "2026-12-20T12:23:28-03:00",
+ "excluidas": {
+  "opinion": 14
+ },
+ "avisos": [
+  "The Beautiful Mess no respondió",
+  "Fintech Business Weekly no respondió"
+ ],
+ "noticias": [
+  {
+   "id": "cl-bronces-mapocho",
+   "seccion": "chile",
+   "titular": "SMA paralizó Los Bronces por 10 días tras autorización judicial",
+   "resumen": "El Segundo Tribunal Ambiental autorizó a la SMA a paralizar Los Bronces por 10 días, tras una descarga de 340 litros por segundo. El Gobierno decretó emergencia agrícola en la Región Metropolitana y Salud afirma que el agua potable no tiene residuos mineros.",
+   "publicado": "2026-12-20T09:00:00-03:00",
+   "destacada": 1,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "El tribunal autorizó 10 días, no los 30 pedidos po",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/19/paralizan-faena-de-anglo-american-por-10-dias-tras-derrames-de-material-peligroso-al-mapocho.shtml"
+    },
+    {
+     "medio": "24 Horas",
+     "nota": "La paralización, en la Resolución Exenta N°3473, e",
+     "url": "https://www.24horas.cl/actualidad/nacional/tribunal-ambiental-autoriza-paralizacion-de-los-bronces-por-10-dias"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "La resolución consigna un caudal de 340 litros por",
+     "url": "https://www.cnnchile.com/pais/sma-ordena-paralizar-los-bronces-tras-autorizacion-del-segundo-tribunal-ambiental/"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "El Gobierno decretó emergencia agrícola y alerta s",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-decreto-emergencia-agricola-en-la-region-metropolitana-por/2026-12-19/233842.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "La Seremi de Salud cursó un tercer sumario sanitar",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/19/gobierno-decreta-emergencia-agricola-y-cursa-tercer-sumario-sanitario-a-los-bronces-por-derrames.shtml"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "La subsecretaria de Salud descartó residuos minero",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/20/es-un-agua-segura-salud-descarta-contaminacion-del-agua-potable-en-rm-tras-derrame-en-rio-mapocho.shtml"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "Aguas Andinas dijo que Las Condes, Vitacura y Lo B",
+     "url": "https://www.cnnchile.com/pais/aguas-andinas-por-derrame-de-los-bronces-pueden-seguir-tomando-el-agua-potable-que-llega-a-sus-casas/"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "Sernageomin fijó el martes 22 de diciembre como pl",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sernageomin-entrego-plazo-para-frenar-vertimientos-y-reparar-bombas-en/2026-12-19/202551.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Anglo American admitió que aún no logra contener l",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/19/anglo-american-admite-que-no-logra-contener-descarga-contaminante-al-mapocho-es-un-evento-grave.shtml"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Diputados anunciaron sesiones especiales de las co",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/20/diputados-exigen-respuestas-a-anglo-american-tras-nuevo-derrame-en-minera-los-bronces.shtml"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "Repasa la cronología del caso, iniciado el 25 de n",
+     "url": "https://www.ex-ante.cl/nacional/claves-caso-anglo-american-los-bronces/"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "Identifica a los actores de la crisis entre la emp",
+     "url": "https://www.ex-ante.cl/negocios/minero-mapocho-los-bronces-anglo-american/"
+    },
+    {
+     "medio": "Cooperativa",
+     "nota": "El senador Matías Walker dijo que los derrames pod",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrames-de-los-bronces-pueden-ser-sancionados-por-nueva-ley-de-delitos/2026-12-19/170216.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-schalper-empleo",
+   "seccion": "chile",
+   "titular": "Schalper dice que hay que revisar las 40 horas ante el 10% de desempleo",
+   "resumen": "El ministro del Trabajo, Diego Schalper, dijo que hay que revisar la ley de 40 horas, con el desempleo en 10%. Informó un fondo de US$550 millones para medidas de corto plazo y un bono por hijo que anunciará el Presidente.",
+   "publicado": "2026-12-20T09:15:38-03:00",
+   "destacada": 2,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/trabajo/ministro-schalper-tenemos-que-revisar-las-40-horas/2026-12-20/091538.html"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "La entrevista con El Mercurio también aborda su re",
+     "url": "https://www.ex-ante.cl/politica/schalper-creo-40-horas-tenemos-que-revisar/"
+    },
+    {
+     "medio": "Chócale",
+     "nota": "En un punto de prensa precisó el fondo de US$550 m",
+     "url": "https://chocale.cl/2026/12/las-primeras-definiciones-de-diego-schalper-como-ministro-del-trabajo/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "El sábado se reunió con diputados republicanos. El",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/19/schalper-inicia-acercamientos-con-el-oficialismo-y-llama-a-la-unidad-en-medio-de-crisis-laboral.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-criteria-problemas",
+   "seccion": "chile",
+   "titular": "Criteria: empleo y costo de la vida lideran los problemas del país",
+   "resumen": "Según la encuesta Criteria, tres de los cuatro problemas más mencionados son económicos y luego aparece la seguridad. La aprobación del presidente Kast se mantuvo en 19% por segunda semana consecutiva.",
+   "publicado": "2026-12-20T11:42:27-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Ex-Ante",
+     "nota": "",
+     "url": "https://www.ex-ante.cl/politica/criteria-falta-empleo-costo-vida-problemas/"
+    }
+   ]
+  },
+  {
+   "id": "cl-viviendas-rolando",
+   "seccion": "chile",
+   "titular": "Rolando dice que la construcción de viviendas está baja este año",
+   "resumen": "El ministro de Vivienda, Guillermo Rolando, dijo a La Tercera que el inicio de construcciones este año está bajo el de años anteriores. Aun así, afirmó que sigue viable la meta de 400 mil soluciones habitacionales.",
+   "publicado": "2026-12-20T10:23:08-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/vivienda/rolando-el-numero-de-construccion-de-viviendas-esta-bajito-en-anos/2026-12-20/102308.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-circular-colegios",
+   "seccion": "chile",
+   "titular": "Superintendencia de Educación presentó nueva circular de reglamentos internos",
+   "resumen": "La Superintendencia de Educación presentó una circular de reglamentos internos para colegios de básica y media con reconocimiento oficial. El objetivo declarado es reducir la carga administrativa y reforzar la autonomía escolar en convivencia y seguridad.",
+   "publicado": "2026-12-19T18:08:26-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/educacion/colegios/educacion-presento-nueva-circular-de-reglamentos-internos-para/2026-12-19/180826.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-vientos-dmc",
+   "seccion": "chile",
+   "titular": "Meteorología advierte vientos de hasta 80 km/h en nueve regiones",
+   "resumen": "La Dirección Meteorológica emitió dos avisos por viento que afectarán a nueve regiones entre este domingo y el lunes. Las rachas podrían llegar a 80 km/h en el litoral de Los Lagos y en el sector insular norte de Aysén.",
+   "publicado": "2026-12-20T02:45:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "24 Horas",
+     "nota": "Un aviso incluye la cordillera de la Región Metrop",
+     "url": "https://www.24horas.cl/el-tiempo/vientos-de-hasta-80-km-h-meteorologia-advierte-por-dos-eventos-que"
+    }
+   ]
+  },
+  {
+   "id": "cl-teleferico-empresarial",
+   "seccion": "chile",
+   "titular": "Estudio estima en 13 minutos el viaje del teleférico a Ciudad Empresarial",
+   "resumen": "Según un estudio de GPS Property citado por Ex-Ante, el Teleférico Bicentenario podría reducir a 13 minutos el viaje entre Tobalaba y Ciudad Empresarial.",
+   "publicado": "2026-12-20T12:03:51-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Ex-Ante",
+     "nota": "",
+     "url": "https://www.ex-ante.cl/negocios/efecto-nuevo-teleferico-ciudad-empresarial/"
+    }
+   ]
+  },
+  {
+   "id": "cl-vuelos-punta-arenas",
+   "seccion": "chile",
+   "titular": "DGAC advierte posibles cancelaciones en el aeropuerto de Punta Arenas",
+   "resumen": "La DGAC informó que el vuelo LA 096 de Latam tuvo problemas al arribar de madrugada al aeropuerto Carlos Ibáñez del Campo y bloqueó puentes de embarque. El organismo advirtió que algunos vuelos podrían cancelarse.",
+   "publicado": "2026-12-20T10:11:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "24 Horas",
+     "nota": "",
+     "url": "https://www.24horas.cl/regiones/zona-sur/magallanes/vuelos-cancelados-aeropuerto-punta-arenas"
+    }
+   ]
+  },
+  {
+   "id": "mu-ormuz-petroleros",
+   "seccion": "mundo",
+   "titular": "Irán reporta cuatro petroleros incendiados en el estrecho de Ormuz",
+   "resumen": "La Guardia Revolucionaria de Irán elevó a cuatro los petroleros incendiados en el estrecho de Ormuz desde la madrugada del sábado. Según el organismo, las naves hacían transferencias de crudo de barco a barco cuando ocurrieron las explosiones.",
+   "publicado": "2026-12-20T04:10:00-03:00",
+   "destacada": 3,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "24 Horas",
+     "nota": "",
+     "url": "https://www.24horas.cl/internacional/noticias/iran-reporta-cuatro-petroleros-incendiados-en-el-estrecho-de-ormuz"
+    }
+   ]
+  },
+  {
+   "id": "mu-nino-2027",
+   "seccion": "mundo",
+   "titular": "El Niño de 2027 podría costar hasta 2% del PIB en Latinoamérica",
+   "resumen": "El País recoge cinco datos sobre el fenómeno, descrito como el más intenso desde que hay registros modernos. Según el medio, puede generar pérdidas equivalentes al 2% del PIB, elevar el riesgo de dengue y tensionar el Canal de Panamá y la matriz eléctrica.",
+   "publicado": "2026-12-20T06:30:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País",
+     "nota": "",
+     "url": "https://elpais.com/america-futura/2026-12-20/cinco-datos-para-entender-lo-que-vendra-en-2027-con-el-nino-en-latinoamerica.html"
+    }
+   ]
+  },
+  {
+   "id": "mu-protestas-israel",
+   "seccion": "mundo",
+   "titular": "Marcha de Netanyahu en Tel Aviv deja 45 detenidos y 43 policías heridos",
+   "resumen": "Miles de manifestantes de derecha, convocados por el ex primer ministro Benjamin Netanyahu, marcharon en Tel Aviv contra el gobierno de Gadi Eisenkot. La jornada terminó con 45 detenidos y 43 policías heridos, y 34 personas fueron trasladadas a centros asistenciales.",
+   "publicado": "2026-12-20T10:44:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BBC Mundo",
+     "nota": "",
+     "url": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Detalla 45 detenidos, 43 policías heridos y 34 tra",
+     "url": "https://www.biobiochile.cl/noticias/internacional/mediooriente/2026/12/20/netanyahu-lleva-su-ofensiva-contra-el-nuevo-gobierno-de-israel-a-las-calles-tras-perder-el-poder.shtml"
+    }
+   ]
+  },
+  {
+   "id": "tc-openai-bsd",
+   "seccion": "tecnologia",
+   "titular": "OpenAI dice que resolvió la conjetura de rango de Birch y Swinnerton-Dyer",
+   "resumen": "OpenAI afirmó haber resuelto la conjetura de rango de Birch y Swinnerton-Dyer para curvas elípticas sobre los racionales, problema ligado al Premio del Milenio. The Verge advierte que el resultado todavía debe ser verificado.",
+   "publicado": "2026-12-20T08:59:15-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+     "medio": "AlphaXiv",
+     "nota": "Trabajo sobre la conjetura de rango para curvas el",
+     "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+    }
+   ]
+  },
+  {
+   "id": "tc-artex-ciberataques",
+   "seccion": "tecnologia",
+   "titular": "BBC reporta una herramienta de IA detrás de una ola de ciberataques",
+   "resumen": "Según la BBC, en los últimos dos meses aumentaron los ciberataques contra servicios y grandes marcas, potenciados por una herramienta de inteligencia artificial llamada Artex. Un especialista consultado por el medio dijo no haber visto algo similar en 25 años informando sobre ciberseguridad.",
+   "publicado": "2026-12-20T08:00:13-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BBC Mundo",
+     "nota": "",
+     "url": "https://www.bbc.com/mundo/articles/cm0rkkr7wvvwo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "tc-1password-linux",
+   "seccion": "tecnologia",
+   "titular": "1Password dejará de usar equipos Linux tras un acceso por entrevista falsa",
+   "resumen": "Según The Register, 1Password dejará de usar dispositivos Linux corporativos luego de que una entrevista de trabajo falsa derivara en una intrusión a la empresa.",
+   "publicado": "2026-12-19T12:15:45-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Register",
+     "nota": "",
+     "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+    }
+   ]
+  },
+  {
+   "id": "tc-tv-reviews",
+   "seccion": "tecnologia",
+   "titular": "Rtings detecta televisores que mejoran su imagen solo durante pruebas",
+   "resumen": "Rtings examinó el software interno de varios televisores y encontró menciones a sus propias pruebas, entre ellas en equipos de LG. Según el medio, algunos modelos solo mejoran su rendimiento cuando detectan que están siendo examinados.",
+   "publicado": "2026-12-20T09:31:10-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Xataka",
+     "nota": "",
+     "url": "https://www.xataka.com/televisores/teles-querian-sacar-sobresaliente-reviews-investigacion-ha-descubierto-que-algunas-solo-mejoraban-cuando-examinaban"
+    }
+   ]
+  },
+  {
+   "id": "tc-europa-fabricas-ia",
+   "seccion": "tecnologia",
+   "titular": "Europa destina hasta 20 millones de euros a unir sus fábricas de IA",
+   "resumen": "Europa ya tiene 19 fábricas de inteligencia artificial en marcha y prevé una plataforma de software soberana, abierta e interoperable para operarlas como red. El presupuesto previsto para ese software llega hasta 20 millones de euros.",
+   "publicado": "2026-12-20T07:31:12-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Xataka",
+     "nota": "",
+     "url": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que"
+    }
+   ]
+  },
+  {
+   "id": "tc-faa-smart",
+   "seccion": "tecnologia",
+   "titular": "Controlador de la FAA dice que un sistema de IA confunde a sus colegas",
+   "resumen": "Un controlador aéreo de la FAA, citado por TechCrunch, afirmó que la integración apresurada del sistema de IA SMART dejó a sus colegas confundidos y frustrados.",
+   "publicado": "2026-12-19T17:43:28-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    }
+   ]
+  },
+  {
+   "id": "pr-lenny-ia-pm",
+   "seccion": "producto",
+   "titular": "Comunidad de Lenny aborda el desorden que genera la IA en producto",
+   "resumen": "La edición 310 de Community Wisdom, de Lenny's Newsletter, reúne respuestas sobre cómo contener el desorden generado por IA, la ansiedad de carrera asociada y el límite de las herramientas que construye el negocio.",
+   "publicado": "2026-12-19T13:10:03-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Lenny's Newsletter",
+     "nota": "",
+     "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated"
+    }
+   ]
+  },
+  {
+   "id": "pr-typescript-mappers",
+   "seccion": "producto",
+   "titular": "Un ensayo explica por qué importa la nueva API de TypeScript",
+   "resumen": "Colin McDonnell publica un ensayo sobre la Content Mapper API de TypeScript, que describe como un cambio relevante para transformar datos en el lenguaje. El texto circuló en Hacker News con más de 300 puntos.",
+   "publicado": "2026-12-20T04:48:49-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "colinhacks.com",
+     "nota": "",
+     "url": "https://colinhacks.com/essays/typescript-content-mappers"
+    }
+   ]
+  },
+  {
+   "id": "pr-adobe-ia",
+   "seccion": "producto",
+   "titular": "Un análisis plantea que la IA baja la barrera de entrada de Photoshop",
+   "resumen": "Xataka repasa cómo Photoshop partió como una herramienta de alta barrera técnica y sostiene que la IA generativa deja esas funciones al alcance de más personas. El texto plantea ese cambio como un problema para el modelo de negocio de Adobe.",
+   "publicado": "2026-12-20T07:01:10-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Xataka",
+     "nota": "",
+     "url": "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo"
+    }
+   ]
+  },
+  {
+   "id": "ft-tenpo-neobanco",
+   "seccion": "fintech",
+   "titular": "Tenpo comenzó a operar como el primer neobanco de Chile",
+   "resumen": "La compañía del grupo Credicorp anunció que ya opera como banco y ofrecerá cuenta corriente, tarjeta de crédito, créditos de consumo y depósitos a plazo en su aplicación. Sus más de 2,8 millones de clientes se incorporarán de forma gradual.",
+   "publicado": "2026-12-17T16:00:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "La CMF le otorgó autorización de funcionamiento el",
+     "url": "https://chocale.cl/2026/12/tenpo-inicio-operaciones-como-el-primer-neobanco-del-pais/"
+    }
+   ]
+  },
+  {
+   "id": "ft-khipu-more",
+   "seccion": "fintech",
+   "titular": "Khipu lanza un conector para que asistentes de IA usen datos financieros",
+   "resumen": "Khipu More permite que ChatGPT, Claude, Grok o Perplexity consulten, con permiso del usuario, datos de bancos, Previred y el SII. Está en versión alfa, con lista de espera, antes del Sistema de Finanzas Abiertas previsto para julio de 2027.",
+   "publicado": "2026-12-17T10:21:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "",
+     "url": "https://chocale.cl/2026/12/khipu-lanza-conector-para-que-la-ia-ordene-las-finanzas/"
+    }
+   ]
+  },
+  {
+   "id": "ft-pagos-agenticos",
+   "seccion": "fintech",
+   "titular": "Visa y Transbank preparan a los comercios chilenos para pagos con IA",
+   "resumen": "Visa amplió a Chile su programa Agentic Ready, en alianza con Transbank, para procesar compras hechas por agentes de inteligencia artificial. Las pruebas incluyen búsqueda de productos, compra e interacciones de posventa.",
+   "publicado": "2026-12-15T10:01:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "",
+     "url": "https://chocale.cl/2026/12/visa-y-transbank-preparar-a-los-comercios-para-los-pagos-agenticos/"
+    }
+   ]
+  },
+  {
+   "id": "ft-banco-chile-pymes",
+   "seccion": "fintech",
+   "titular": "Banco de Chile abre en Las Condes su primer centro para pymes",
+   "resumen": "El Centro Pymes para Chile atenderá a clientes y no clientes con ejecutivos y productos como factoring, leasing y cash management. El banco proyecta abrir espacios en Antofagasta, Valparaíso, Concepción y Temuco.",
+   "publicado": "2026-12-19T07:00:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "El espacio también ofrecerá charlas con AWS, Visa ",
+     "url": "https://chocale.cl/2026/12/banco-de-chile-inaugura-su-primer-centro-de-atencion-para-clientes-pyme/"
+    }
+   ]
+  },
+  {
+   "id": "ft-bunq-canada",
+   "seccion": "fintech",
+   "titular": "El neobanco bunq supera el primer trámite regulatorio para entrar a Canadá",
+   "resumen": "El neobanco holandés bunq superó los primeros trámites regulatorios para preparar su ingreso al mercado canadiense, según informó Finextra.",
+   "publicado": "2026-12-18T15:49:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  }
+ ]
+}
