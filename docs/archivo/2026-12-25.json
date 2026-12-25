@@ -1,0 +1,491 @@
+{
+ "fecha": "2026-12-25",
+ "edicion": 12,
+ "generado": "2026-12-25T13:41:16-03:00",
+ "excluidas": {
+  "opinion": 16
+ },
+ "avisos": [],
+ "noticias": [
+  {
+   "id": "cl-bronces-cierre",
+   "seccion": "chile",
+   "titular": "Gobierno mantiene cerrada Los Bronces y pedirá extender la paralización",
+   "resumen": "El ministro Daniel Mas afirmó que Los Bronces no operará hasta cumplir las medidas de Sernageomin y que Anglo American deberá pagar los daños. El Ejecutivo pedirá extender la paralización, según Ex-Ante; la empresa anunció otros 15 días hábiles de suspensión.",
+   "publicado": "2026-12-25T13:27:00-03:00",
+   "destacada": 1,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "Mas dijo que la faena no reabre mientras no se cum",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/mas-no-se-va-a-abrir-los-bronces-mientras-no-se-cumpla-con-lo-que-hemos/2026-12-25/113942.html"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "El Gobierno pedirá extender la paralización de la ",
+     "url": "https://www.ex-ante.cl/nacional/extender-paralizacion-los-bronces/"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "Las medidas exigidas subieron a 16 y cuatro ya fue",
+     "url": "https://www.cnnchile.com/pais/ministro-mas-anglo-american-debera-pagar-crisis-ambiental-los-bronces/"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "Anglo American confirmó una suspensión de 15 días ",
+     "url": "https://www.cnnchile.com/pais/anglo-american-confirma-que-los-bronces-permanecera-con-sus-operaciones-suspendidas-por-otros-15-dias-habiles/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "El subsecretario de Medio Ambiente adelantó que pe",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/ministro-mas-no-vamos-a-negociar-el-cumplimiento-de-la-ley-anglo-american-debera-pagar-lo-que-hizo.shtml"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "El MOP evalúa una propuesta de la Universidad de C",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-suma-al-mundo-academico-al-combate-de-la-emergencia-por-el-derrame-de-los-bronces.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-maipo-metales",
+   "seccion": "chile",
+   "titular": "Análisis detectan metales sobre la norma en el río Maipo",
+   "resumen": "Laboratorios de la PUCV y la UPLA detectaron químicos sobre los límites en el río Maipo, según Cooperativa. Ex-Ante reporta que ocho muestras informadas por el gobernador de Valparaíso mostraron manganeso y otros metales por sobre la norma de riego.",
+   "publicado": "2026-12-25T11:28:39-03:00",
+   "destacada": 2,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "Los análisis de la PUCV y la UPLA detectaron quími",
+     "url": "https://www.cooperativa.cl/noticias/pais/region-de-valparaiso/contaminacion-de-los-bronces-llego-a-region-de-valparaiso-rio-maipo/2026-12-25/112839.html"
+    },
+    {
+     "medio": "Ex-Ante",
+     "nota": "El gobernador Rodrigo Mundaca informó ocho muestra",
+     "url": "https://www.ex-ante.cl/nacional/manganeso-sobre-norma-maipo-los-bronces/"
+    }
+   ]
+  },
+  {
+   "id": "cl-casinos-pagos",
+   "seccion": "chile",
+   "titular": "Casinos online quedan ilegales y Betano suspende sus operaciones",
+   "resumen": "La ley 21.866 prohíbe desde el 24 de diciembre los casinos online no autorizados y que bancos y operadores de pago procesen sus transacciones; el fútbol tiene hasta marzo para retirar auspicios. Betano suspendió sus operaciones y afirmó que liquidó o reembolsó las apuestas abiertas.",
+   "publicado": "2026-12-25T12:32:39-03:00",
+   "destacada": 3,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "La publicidad en el fútbol tiene plazo hasta marzo",
+     "url": "https://www.cooperativa.cl/noticias/pais/juegos-de-azar/casinos-online-ya-son-ilegales-futbol-tiene-hasta-marzo-para-terminar/2026-12-25/123239.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "El artículo 101 impide a bancos y operadores de pa",
+     "url": "https://biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/tras-su-publicacion-en-el-diario-oficial-ya-es-ilegal-procesar-pagos-de-apuestas-en-casinos-online.shtml"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Betano suspendió el 24 de diciembre y dijo que liq",
+     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/betano-suspende-operaciones-en-chile-tras-nueva-arremetida-contra-casas-de-apuestas-ilegales.shtml"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "La empresa afirmó que busca reanudar cuando las co",
+     "url": "https://www.cnnchile.com/negocios/betano-suspende-sus-operaciones-en-chile-y-asegura-que-busca-reanudarlas-tan-pronto-como-las-condiciones-regulatorias-lo-permitan/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "El Gobierno evalúa enviar antes de marzo un proyec",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-lechugas-mapocho",
+   "seccion": "chile",
+   "titular": "Gobierno monitorea la eliminación de lechugas de 36 productores",
+   "resumen": "El Ministerio de Agricultura monitorea a 36 productores, con 18 hectáreas, para certificar la eliminación de lechugas regadas con agua del Mapocho, según el subsecretario Francesco Venezian. La medida es preventiva tras una muestra con cobre elevado; la minera deberá compensar.",
+   "publicado": "2026-12-25T12:03:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-monitorea-eliminacion-de-lechugas-de-36-productores-que-regaron/2026-12-25/103951.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Son 18 hectáreas de agricultura familiar; las hort",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-identifica-a-primeros-36-agricultores-que-deberan-eliminar-lechugas-contempla-18-hectareas.shtml"
+    },
+    {
+     "medio": "24 Horas",
+     "nota": "Agricultura aplica la Ficha de Afectación Silvoagr",
+     "url": "https://www.24horas.cl/actualidad/nacional/los-bronces-agricultores-lechugas-afectadas"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "El jueves se reabrió la bocatoma del canal Mallara",
+     "url": "https://www.cnnchile.com/pais/mapocho-36-agricultores-eliminacion-lechugas-compensacion-anglo-american/"
+    }
+   ]
+  },
+  {
+   "id": "cl-criteria-kast",
+   "seccion": "chile",
+   "titular": "Encuesta Criteria sitúa la aprobación de Kast en 15%",
+   "resumen": "Según Agenda Criteria, la aprobación de José Antonio Kast bajó a 15% y la desaprobación llegó a 75%. En la misma encuesta, 87% atribuye responsabilidad a Anglo American y 70% al Gobierno por la contaminación del Mapocho.",
+   "publicado": "2026-12-25T09:29:30-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Ex-Ante",
+     "nota": "El sondeo cifra en 73% la mala evaluación de la ge",
+     "url": "https://www.ex-ante.cl/politica/criteria-aprobacion-kast-pero-nivel-15/"
+    },
+    {
+     "medio": "CNN Chile",
+     "nota": "Panel en línea no probabilístico de 802 personas c",
+     "url": "https://www.cnnchile.com/pais/criteria-kast-baja-cuatro-puntos-y-llega-a-15-su-aprobacion-mas-baja-tras-semana-marcada-por-desastre-ambiental-en-el-mapocho/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Un 57% también responsabiliza al gobierno anterior",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/24/criteria-aprobacion-de-kast-cae-a-15-y-70-apunta-a-gobierno-como-responsable-por-crisis-del-mapocho.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-codelco-bronces",
+   "seccion": "chile",
+   "titular": "Codelco dejaría de recibir hasta US$ 36 millones por la paralización",
+   "resumen": "Codelco dejaría de percibir hasta US$ 36 millones de ingresos por un mes de paralización de Los Bronces, según Ex-Ante. El medio vincula esa merma a la crisis ambiental del yacimiento de Anglo American.",
+   "publicado": "2026-12-25T09:57:41-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Ex-Ante",
+     "nota": "",
+     "url": "https://www.ex-ante.cl/negocios/codelco-los-bronces-minera-mapocho/"
+    }
+   ]
+  },
+  {
+   "id": "cl-profesores-bienestar",
+   "seccion": "chile",
+   "titular": "El 32,3% de los profesores dejaría la sala de clases",
+   "resumen": "El 90% de los profesores declara amar la enseñanza, pero 32,3% dejaría la sala si pudiera, según el Índice Nacional de Bienestar Docente 2026. El estudio de la USS, la UDD y Elige Educar consultó a 3.642 docentes.",
+   "publicado": "2026-12-25T12:18:55-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/educacion/profesores/pese-a-la-vocacion-un-tercio-de-los-profesores-dejaria-las-clases/2026-12-25/121855.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-bronces-2019",
+   "seccion": "chile",
+   "titular": "Documentos revelan derrame de Anglo American al río Colina en 2019",
+   "resumen": "Documentos internos de Anglo American revelan que el 1 de enero de 2019 se derramaron 408.000 litros de agua con carga química al río Colina, según Cooperativa. El episodio se reporta en medio de la crisis actual del Mapocho.",
+   "publicado": "2026-12-24T21:29:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/documentos-internos-revelan-desconocido-derrame-de-anglo-american-en-el/2026-12-24/212900.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-tocopilla-alerta",
+   "seccion": "chile",
+   "titular": "Alerta amarilla en Tocopilla: evacúan a 250 personas",
+   "resumen": "La activación de la quebrada El Limón obligó a evacuar de forma preventiva a 250 personas en Tocopilla, bajo alerta amarilla de Senapred. BioBioChile reportó además la interrupción de la Ruta 1 por desprendimiento de material.",
+   "publicado": "2026-12-25T10:50:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "nota": "La alerta SAE se emitió cerca de las 3:18 horas.",
+     "url": "https://www.cooperativa.cl/noticias/pais/region-de-antofagasta/alerta-amarilla-en-tocopilla-activacion-de-quebrada-provoco-la/2026-12-25/103823.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "Un desprendimiento interrumpió la Ruta 1 a la altu",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-antofagasta/2026/12/25/tocopilla-en-alerta-amarilla-por-lluvias-reportan-250-personas-evacuadas-y-una-ruta-interrumpida.shtml"
+    }
+   ]
+  },
+  {
+   "id": "mu-finlandia-misil",
+   "seccion": "mundo",
+   "titular": "Finlandia afirma que derribó un misil ruso en su espacio aéreo",
+   "resumen": "El Gobierno de Finlandia afirmó que el objeto derribado el miércoles en su espacio aéreo era un misil ruso. Helsinki convocó al embajador ruso y sostiene que el suceso no fue un acto deliberado contra su territorio.",
+   "publicado": "2026-12-25T10:45:59-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html"
+    }
+   ]
+  },
+  {
+   "id": "mu-trump-cuba",
+   "seccion": "mundo",
+   "titular": "Trump decidirá en semanas si hay acción militar en Cuba",
+   "resumen": "Donald Trump aseguró que decidirá en las próximas semanas si Estados Unidos necesita una acción militar en Cuba. El presidente afirmó que ocurrirá algo en la isla antes de que deje el cargo, en enero de 2029.",
+   "publicado": "2026-12-25T06:32:20-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html"
+    }
+   ]
+  },
+  {
+   "id": "mu-ucrania-civiles",
+   "seccion": "mundo",
+   "titular": "Ucrania reporta 3.305 civiles muertos entre enero y noviembre",
+   "resumen": "Al menos 3.305 civiles ucranianos murieron entre enero y noviembre de 2026 por ataques atribuidos al Kremlin, según El País. Es la cifra anual más alta desde 2022, pese a una tregua navideña acordada con Rusia.",
+   "publicado": "2026-12-25T07:54:44-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html"
+    }
+   ]
+  },
+  {
+   "id": "te-ciberataques-espana",
+   "seccion": "tecnologia",
+   "titular": "Ikea e Iberia se suman a ciberataques contra empresas en España",
+   "resumen": "Ikea e Iberia se sumaron a intrusiones que, según El País, han afectado en las últimas semanas a Endesa, Renfe, Aena, la Agencia Tributaria, Redsys, la DGT e Indra, entre otras empresas y organismos.",
+   "publicado": "2026-12-25T08:05:43-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "El País América",
+     "nota": "",
+     "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html"
+    }
+   ]
+  },
+  {
+   "id": "te-anacron-backdoor",
+   "seccion": "tecnologia",
+   "titular": "Reportan una puerta trasera en anacron desde diciembre de 2025",
+   "resumen": "Un aviso en la lista oss-security reportó una puerta trasera en el código fuente de anacron, presente desde diciembre de 2025. El hallazgo circula entre desarrolladores por el riesgo para sistemas que usan ese programador de tareas.",
+   "publicado": "2026-12-24T16:48:05-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Hacker News",
+     "nota": "",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    }
+   ]
+  },
+  {
+   "id": "te-airdrop-tls",
+   "seccion": "tecnologia",
+   "titular": "Divulgan un ataque sin interacción contra AirDrop por un fallo TLS",
+   "resumen": "Investigadores divulgaron una cadena de ataque sin interacción contra AirDrop, atribuida a un fallo de TLS, según un reporte publicado el 24 de diciembre. La falla permitiría afectar un dispositivo sin que el usuario abra un archivo.",
+   "publicado": "2026-12-24T18:42:31-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Hacker News",
+     "nota": "",
+     "url": "https://calif.io/research/airdrop"
+    }
+   ]
+  },
+  {
+   "id": "te-discord-xbox-rust",
+   "seccion": "tecnologia",
+   "titular": "Discord y Xbox reescriben aplicaciones en Rust ante escasez de RAM",
+   "resumen": "Discord y Xbox reescribieron aplicaciones de escritorio en Rust, en medio de una escasez de memoria RAM. Xbox informó que el inicio en una ROG Ally X bajó de 10,7 a 1,7 segundos en la versión nueva.",
+   "publicado": "2026-12-25T09:30:25-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Xataka",
+     "nota": "",
+     "url": "https://www.xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa"
+    }
+   ]
+  },
+  {
+   "id": "te-vw-china",
+   "seccion": "tecnologia",
+   "titular": "Volkswagen anota pérdida de US$ 6.500 millones y presión en China",
+   "resumen": "Volkswagen registró una pérdida trimestral de US$ 6.500 millones y enfrenta presión de la competencia de autos eléctricos en China, según The Verge. El medio describe el caso como una advertencia para otros fabricantes occidentales.",
+   "publicado": "2026-12-25T09:00:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
+    }
+   ]
+  },
+  {
+   "id": "te-ia-abogados",
+   "seccion": "tecnologia",
+   "titular": "Abogados en España reducen trámites de horas a minutos con IA",
+   "resumen": "Despachos de abogados en España incorporaron herramientas de IA para redactar escritos y trámites. Un profesional citado por Xataka dijo que un burofax, que antes tomaba horas, ahora le toma cinco minutos.",
+   "publicado": "2026-12-25T07:00:27-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Xataka",
+     "nota": "",
+     "url": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas"
+    }
+   ]
+  },
+  {
+   "id": "pr-slop-maquinaria",
+   "seccion": "producto",
+   "titular": "Cutler analiza cómo creció la maquinaria del contenido de baja calidad",
+   "resumen": "John Cutler publica un ensayo sobre cómo la maquinaria de contenido de baja calidad se actualizó con las herramientas actuales. El texto parte de la idea de que ese tipo de contenido siempre existió.",
+   "publicado": "2026-12-23T18:31:13-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "The Beautiful Mess",
+     "nota": "",
+     "url": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten"
+    }
+   ]
+  },
+  {
+   "id": "pr-contexto-producto",
+   "seccion": "producto",
+   "titular": "Cutler insiste en el contexto como problema del trabajo de producto",
+   "resumen": "John Cutler argumenta, en un ensayo del 19 de diciembre, que el contexto sigue siendo la pieza que más falta en el trabajo de producto. El texto no presenta resultados de un estudio, sino una reflexión del autor.",
+   "publicado": "2026-12-19T14:37:54-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "The Beautiful Mess",
+     "nota": "",
+     "url": "https://cutlefish.substack.com/p/tbm-457-context-context-context"
+    }
+   ]
+  },
+  {
+   "id": "fi-canada-efectivo",
+   "seccion": "fintech",
+   "titular": "Bancos de Canadá buscan calmar el temor a quedarse sin efectivo",
+   "resumen": "Bancos canadienses intentan calmar la preocupación por escasez de efectivo después de que Ottawa recomendara tener billetes ante un posible ciberataque a la banca en línea, según BBC. Algunos usuarios reportaron problemas para retirar dinero.",
+   "publicado": "2026-12-24T20:59:07-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BBC Mundo",
+     "nota": "",
+     "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "fi-bybit-latam",
+   "seccion": "fintech",
+   "titular": "Bybit Pay permite pagar cuentas con cripto en parte de Latinoamérica",
+   "resumen": "Bybit Pay habilitó el pago de cuentas cotidianas con saldo en cripto para usuarios elegibles en mercados seleccionados de Latinoamérica, según Finextra. La empresa dice tener más de 90 millones de usuarios en el mundo.",
+   "publicado": "2026-12-23T06:00:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/pressarticle/112012/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  },
+  {
+   "id": "fi-kapital-deuda",
+   "seccion": "fintech",
+   "titular": "Kapital cierra deuda de US$ 80 millones con Fasanara Capital",
+   "resumen": "La fintech mexicana Kapital cerró un financiamiento de deuda por US$ 80 millones con Fasanara Capital, a través de su filial en Colombia, según LatamList. La compañía fue fundada en 2020.",
+   "publicado": "2026-12-22T16:57:54-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "LatamList",
+     "nota": "",
+     "url": "https://latamlist.com/kapital-secures-80m-in-debt-financing-from-fasanara-capital/"
+    }
+   ]
+  },
+  {
+   "id": "fi-kakao-stablecoin",
+   "seccion": "fintech",
+   "titular": "Kakao Pay explora una stablecoin en wones junto a Coinbase",
+   "resumen": "Kakao Pay se asoció con el exchange Coinbase para desarrollar una stablecoin respaldada en wones surcoreanos, según Reuters citado por Finextra.",
+   "publicado": "2026-12-23T13:23:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  },
+  {
+   "id": "fi-getnet-iphone",
+   "seccion": "fintech",
+   "titular": "Getnet ofrece Tap to Pay en iPhone a comercios de España",
+   "resumen": "Getnet, la plataforma de pagos del grupo Santander, habilitó Tap to Pay en iPhone para que sus comercios en España acepten pagos sin contacto, según Finextra. El anuncio es del 24 de diciembre.",
+   "publicado": "2026-12-24T06:00:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Finextra",
+     "nota": "",
+     "url": "https://www.finextra.com/pressarticle/112014/santanders-getnet-offers-tap-to-pay-on-iphone-in-spain?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+   ]
+  }
+ ]
+}
