@@ -1,489 +1,468 @@
 {
- "fecha": "2026-12-25",
- "edicion": 12,
- "generado": "2026-12-25T13:41:16-03:00",
+ "fecha": "2026-12-26",
+ "edicion": 13,
+ "generado": "2026-12-26T12:48:04-03:00",
  "excluidas": {
-  "opinion": 16
+  "opinion": 4
  },
- "avisos": [],
+ "avisos": [
+  "The Beautiful Mess no respondió",
+  "Fintech Business Weekly no respondió"
+ ],
  "noticias": [
   {
-   "id": "cl-bronces-cierre",
+   "id": "cl-lechugas-mapocho",
    "seccion": "chile",
-   "titular": "Gobierno mantiene cerrada Los Bronces y pedirá extender la paralización",
-   "resumen": "El ministro Daniel Mas afirmó que Los Bronces no operará hasta cumplir las medidas de Sernageomin y que Anglo American deberá pagar los daños. El Ejecutivo pedirá extender la paralización, según Ex-Ante; la empresa anunció otros 15 días hábiles de suspensión.",
-   "publicado": "2026-12-25T13:27:00-03:00",
+   "titular": "Gobierno levanta prohibición de venta de lechugas, salvo un predio en María Pinto",
+   "resumen": "Tras reabrir el viernes las bocatomas, el Gobierno levantó la prohibición de vender lechugas del Mapocho. Según Achipia, el riesgo de efectos adversos es inferior al 1%; Salud exceptuó un predio de María Pinto por alto cobre.",
+   "publicado": "2026-12-26T11:17:00-03:00",
    "destacada": 1,
    "tipo": "hecho",
    "fuentes": [
     {
+     "medio": "CNN Chile",
+     "nota": "El ministro Mas informó que no hay nuevas descarga",
+     "url": "https://www.cnnchile.com/pais/crisis-ambiental-por-los-bronces-gobierno-levanta-prohibicion-de-venta-de-lechugas-con-excepcion-de-un-predio-de-maria-pinto/"
+    },
+    {
+     "medio": "BioBioChile",
+     "nota": "El ministro Mas dijo que la emergencia agrícola co",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/emergencia-por-los-bronces-ministro-mas-confirma-que-se-levanta-prohibicion-de-venta-de-lechugas.shtml"
+    },
+    {
+     "medio": "24 Horas",
+     "nota": "Ubica el predio exceptuado en María Pinto.",
+     "url": "https://www.24horas.cl/actualidad/nacional/levantan-prohibicion-venta-lechugas-rio-mapocho"
+    },
+    {
      "medio": "Cooperativa",
-     "nota": "Mas dijo que la faena no reabre mientras no se cum",
-     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/mas-no-se-va-a-abrir-los-bronces-mientras-no-se-cumpla-con-lo-que-hemos/2026-12-25/113942.html"
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-levanto-prohibicion-de-comercializacion-de-lechugas/2026-12-26/102342.html"
     },
     {
      "medio": "Ex-Ante",
-     "nota": "El Gobierno pedirá extender la paralización de la ",
-     "url": "https://www.ex-ante.cl/nacional/extender-paralizacion-los-bronces/"
-    },
-    {
-     "medio": "CNN Chile",
-     "nota": "Las medidas exigidas subieron a 16 y cuatro ya fue",
-     "url": "https://www.cnnchile.com/pais/ministro-mas-anglo-american-debera-pagar-crisis-ambiental-los-bronces/"
-    },
-    {
-     "medio": "CNN Chile",
-     "nota": "Anglo American confirmó una suspensión de 15 días ",
-     "url": "https://www.cnnchile.com/pais/anglo-american-confirma-que-los-bronces-permanecera-con-sus-operaciones-suspendidas-por-otros-15-dias-habiles/"
-    },
-    {
-     "medio": "BioBioChile",
-     "nota": "El subsecretario de Medio Ambiente adelantó que pe",
-     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/ministro-mas-no-vamos-a-negociar-el-cumplimiento-de-la-ley-anglo-american-debera-pagar-lo-que-hizo.shtml"
-    },
-    {
-     "medio": "BioBioChile",
-     "nota": "El MOP evalúa una propuesta de la Universidad de C",
-     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-suma-al-mundo-academico-al-combate-de-la-emergencia-por-el-derrame-de-los-bronces.shtml"
+     "nota": "Recoge la estimación de riesgo inferior al 1% cita",
+     "url": "https://www.ex-ante.cl/nacional/levantan-prohibicion-venta-lechugas/"
     }
    ]
   },
   {
-   "id": "cl-maipo-metales",
+   "id": "cl-sma-bronces",
    "seccion": "chile",
-   "titular": "Análisis detectan metales sobre la norma en el río Maipo",
-   "resumen": "Laboratorios de la PUCV y la UPLA detectaron químicos sobre los límites en el río Maipo, según Cooperativa. Ex-Ante reporta que ocho muestras informadas por el gobernador de Valparaíso mostraron manganeso y otros metales por sobre la norma de riego.",
-   "publicado": "2026-12-25T11:28:39-03:00",
+   "titular": "SMA pide extender hasta 30 días la paralización de Los Bronces",
+   "resumen": "La SMA pidió al Segundo Tribunal Ambiental renovar por hasta 30 días la paralización de Los Bronces, vigente hasta el lunes 28. El superintendente Emanuel Ibarra dijo que Anglo American no ha dado garantías suficientes.",
+   "publicado": "2026-12-26T09:48:00-03:00",
    "destacada": 2,
    "tipo": "hecho",
    "fuentes": [
     {
-     "medio": "Cooperativa",
-     "nota": "Los análisis de la PUCV y la UPLA detectaron quími",
-     "url": "https://www.cooperativa.cl/noticias/pais/region-de-valparaiso/contaminacion-de-los-bronces-llego-a-region-de-valparaiso-rio-maipo/2026-12-25/112839.html"
+     "medio": "BioBioChile",
+     "nota": "Ibarra advirtió que incumplir la orden constituirí",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/sma-pide-a-justicia-mantener-paralizacion-en-los-bronces-y-advierte-posible-delito-si-no-cumplen.shtml"
     },
     {
-     "medio": "Ex-Ante",
-     "nota": "El gobernador Rodrigo Mundaca informó ocho muestra",
-     "url": "https://www.ex-ante.cl/nacional/manganeso-sobre-norma-maipo-los-bronces/"
+     "medio": "Cooperativa",
+     "nota": "",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-solicito-renovar-paralizacion-de-los-bronces-por-hasta-30-dias/2026-12-26/093832.html"
     }
    ]
   },
   {
-   "id": "cl-casinos-pagos",
+   "id": "cl-pulso-kast",
    "seccion": "chile",
-   "titular": "Casinos online quedan ilegales y Betano suspende sus operaciones",
-   "resumen": "La ley 21.866 prohíbe desde el 24 de diciembre los casinos online no autorizados y que bancos y operadores de pago procesen sus transacciones; el fútbol tiene hasta marzo para retirar auspicios. Betano suspendió sus operaciones y afirmó que liquidó o reembolsó las apuestas abiertas.",
-   "publicado": "2026-12-25T12:32:39-03:00",
+   "titular": "Pulso Ciudadano: aprobación de Kast cae a 17,1% y desaprobación llega a 74,4%",
+   "resumen": "Según Pulso Ciudadano, la aprobación del presidente Kast cayó casi 4 puntos, a 17,1%, y la desaprobación subió a 74,4%, el mínimo y el máximo de su gestión.",
+   "publicado": "2026-12-26T10:49:00-03:00",
    "destacada": 3,
    "tipo": "hecho",
    "fuentes": [
     {
-     "medio": "Cooperativa",
-     "nota": "La publicidad en el fútbol tiene plazo hasta marzo",
-     "url": "https://www.cooperativa.cl/noticias/pais/juegos-de-azar/casinos-online-ya-son-ilegales-futbol-tiene-hasta-marzo-para-terminar/2026-12-25/123239.html"
-    },
-    {
      "medio": "BioBioChile",
-     "nota": "El artículo 101 impide a bancos y operadores de pa",
-     "url": "https://biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/tras-su-publicacion-en-el-diario-oficial-ya-es-ilegal-procesar-pagos-de-apuestas-en-casinos-online.shtml"
-    },
-    {
-     "medio": "BioBioChile",
-     "nota": "Betano suspendió el 24 de diciembre y dijo que liq",
-     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/betano-suspende-operaciones-en-chile-tras-nueva-arremetida-contra-casas-de-apuestas-ilegales.shtml"
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/pulso-ciudadano-aprobacion-de-kast-cae-a-minimo-historico-de-171-y-desaprobacion-escala-al-744.shtml"
     },
     {
      "medio": "CNN Chile",
-     "nota": "La empresa afirmó que busca reanudar cuando las co",
-     "url": "https://www.cnnchile.com/negocios/betano-suspende-sus-operaciones-en-chile-y-asegura-que-busca-reanudarlas-tan-pronto-como-las-condiciones-regulatorias-lo-permitan/"
-    },
-    {
-     "medio": "BioBioChile",
-     "nota": "El Gobierno evalúa enviar antes de marzo un proyec",
-     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml"
+     "nota": "Otra encuesta, Criteria del 24 de diciembre, midió",
+     "url": "https://www.cnnchile.com/pais/criteria-kast-baja-cuatro-puntos-y-llega-a-15-su-aprobacion-mas-baja-tras-semana-marcada-por-desastre-ambiental-en-el-mapocho/"
     }
    ]
   },
   {
-   "id": "cl-lechugas-mapocho",
+   "id": "cl-fonasa-atenciones",
    "seccion": "chile",
-   "titular": "Gobierno monitorea la eliminación de lechugas de 36 productores",
-   "resumen": "El Ministerio de Agricultura monitorea a 36 productores, con 18 hectáreas, para certificar la eliminación de lechugas regadas con agua del Mapocho, según el subsecretario Francesco Venezian. La medida es preventiva tras una muestra con cobre elevado; la minera deberá compensar.",
-   "publicado": "2026-12-25T12:03:00-03:00",
+   "titular": "Fonasa y Minsal fijan meta de un millón de atenciones públicas en 2027",
+   "resumen": "Fonasa y la Subsecretaría de Redes Asistenciales firmaron los Acuerdos de Gestión 2027, que abren la ejecución presupuestaria del próximo año. La meta es sumar un millón de atenciones en la red pública.",
+   "publicado": "2026-12-26T01:16:14-03:00",
    "destacada": 0,
    "tipo": "hecho",
    "fuentes": [
     {
      "medio": "Cooperativa",
      "nota": "",
-     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-monitorea-eliminacion-de-lechugas-de-36-productores-que-regaron/2026-12-25/103951.html"
-    },
+     "url": "https://www.cooperativa.cl/noticias/pais/salud/fonasa-y-minsal-firmaron-acuerdo-con-la-meta-de-sumar-un-millon-de/2026-12-26/011614.html"
+    }
+   ]
+  },
+  {
+   "id": "cl-guerra-fianza",
+   "seccion": "chile",
+   "titular": "Corte mantiene en prisión a Manuel Guerra y abre la vía a una fianza",
+   "resumen": "La Corte de Apelaciones de Santiago ratificó la prisión preventiva del exfiscal Manuel Guerra, formalizado por cohecho, violación de secretos y prevaricación. Ordenó una audiencia para evaluar si la cautelar puede reemplazarse por fianza.",
+   "publicado": "2026-12-26T09:05:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
     {
      "medio": "BioBioChile",
-     "nota": "Son 18 hectáreas de agricultura familiar; las hort",
-     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-identifica-a-primeros-36-agricultores-que-deberan-eliminar-lechugas-contempla-18-hectareas.shtml"
-    },
+     "nota": "El tribunal sostuvo que la prisión se justifica so",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/caso-hermosilla-se-abre-arista-que-permitiria-al-exfiscal-manuel-guerra-dejar-la-carcel.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-calor-centro",
+   "seccion": "chile",
+   "titular": "Meteorología advierte hasta 34 grados en el centro del país hasta el lunes",
+   "resumen": "La Dirección Meteorológica advirtió altas temperaturas entre Coquimbo y O'Higgins desde la tarde del sábado hasta el lunes 28, por una dorsal en altura. En el valle de la Región Metropolitana se esperan hasta 34 grados el lunes, según 24 Horas.",
+   "publicado": "2026-12-25T13:49:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
     {
      "medio": "24 Horas",
-     "nota": "Agricultura aplica la Ficha de Afectación Silvoagr",
-     "url": "https://www.24horas.cl/actualidad/nacional/los-bronces-agricultores-lechugas-afectadas"
+     "nota": "",
+     "url": "https://www.24horas.cl/el-tiempo/altas-temperaturas-region-metropolitana-calor"
     },
     {
      "medio": "CNN Chile",
-     "nota": "El jueves se reabrió la bocatoma del canal Mallara",
-     "url": "https://www.cnnchile.com/pais/mapocho-36-agricultores-eliminacion-lechugas-compensacion-anglo-american/"
+     "nota": "Versión previa del aviso: vigencia hasta el doming",
+     "url": "https://www.cnnchile.com/pais/aviso-altas-temperaturas-cuatro-regiones-fin-de-semana-diciembre-2026/"
     }
    ]
   },
   {
-   "id": "cl-criteria-kast",
+   "id": "cl-fauna-san-antonio",
    "seccion": "chile",
-   "titular": "Encuesta Criteria sitúa la aprobación de Kast en 15%",
-   "resumen": "Según Agenda Criteria, la aprobación de José Antonio Kast bajó a 15% y la desaprobación llegó a 75%. En la misma encuesta, 87% atribuye responsabilidad a Anglo American y 70% al Gobierno por la contaminación del Mapocho.",
-   "publicado": "2026-12-25T09:29:30-03:00",
+   "titular": "Alertan por fauna muerta en San Antonio y un posible arrastre desde el Mapocho",
+   "resumen": "Agrupaciones y el concejal Manuel Meza reportaron animales muertos en San Antonio, incluido el puente Lo Gallardo, y plantearon un posible vínculo con residuos del derrame atribuido a Anglo American. Piden análisis toxicológicos.",
+   "publicado": "2026-12-26T08:28:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/26/hallazgo-de-fauna-muerta-enciende-las-alertas-en-san-antonio-por-posible-arrastre-de-residuos-toxicos.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cl-sofofa-empleo-50",
+   "seccion": "chile",
+   "titular": "Sofofa: grandes empresas sumaron 32.373 empleos formales de mayores de 50 años",
+   "resumen": "Un estudio de Sofofa reveló que las grandes empresas sumaron 32.373 empleos asalariados formales para personas de 50 años y más.",
+   "publicado": "2026-12-25T20:45:42-03:00",
    "destacada": 0,
    "tipo": "hecho",
    "fuentes": [
     {
      "medio": "Ex-Ante",
-     "nota": "El sondeo cifra en 73% la mala evaluación de la ge",
-     "url": "https://www.ex-ante.cl/politica/criteria-aprobacion-kast-pero-nivel-15/"
-    },
-    {
-     "medio": "CNN Chile",
-     "nota": "Panel en línea no probabilístico de 802 personas c",
-     "url": "https://www.cnnchile.com/pais/criteria-kast-baja-cuatro-puntos-y-llega-a-15-su-aprobacion-mas-baja-tras-semana-marcada-por-desastre-ambiental-en-el-mapocho/"
-    },
-    {
-     "medio": "BioBioChile",
-     "nota": "Un 57% también responsabiliza al gobierno anterior",
-     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/24/criteria-aprobacion-de-kast-cae-a-15-y-70-apunta-a-gobierno-como-responsable-por-crisis-del-mapocho.shtml"
+     "nota": "El título del medio sitúa el dato en un contexto d",
+     "url": "https://www.ex-ante.cl/negocios/empleo-empresas-contratan-mayores-50-anos/"
     }
    ]
   },
   {
-   "id": "cl-codelco-bronces",
+   "id": "cl-sismo-atacama",
    "seccion": "chile",
-   "titular": "Codelco dejaría de recibir hasta US$ 36 millones por la paralización",
-   "resumen": "Codelco dejaría de percibir hasta US$ 36 millones de ingresos por un mes de paralización de Los Bronces, según Ex-Ante. El medio vincula esa merma a la crisis ambiental del yacimiento de Anglo American.",
-   "publicado": "2026-12-25T09:57:41-03:00",
-   "destacada": 0,
-   "tipo": "hecho",
-   "fuentes": [
-    {
-     "medio": "Ex-Ante",
-     "nota": "",
-     "url": "https://www.ex-ante.cl/negocios/codelco-los-bronces-minera-mapocho/"
-    }
-   ]
-  },
-  {
-   "id": "cl-profesores-bienestar",
-   "seccion": "chile",
-   "titular": "El 32,3% de los profesores dejaría la sala de clases",
-   "resumen": "El 90% de los profesores declara amar la enseñanza, pero 32,3% dejaría la sala si pudiera, según el Índice Nacional de Bienestar Docente 2026. El estudio de la USS, la UDD y Elige Educar consultó a 3.642 docentes.",
-   "publicado": "2026-12-25T12:18:55-03:00",
+   "titular": "Sismo de magnitud 5,0 se percibió esta mañana en la Región de Atacama",
+   "resumen": "Un sismo de magnitud 5,0 se percibió a las 11:57 en la Región de Atacama, según el Centro Sismológico Nacional. El movimiento se registró a 18,7 kilómetros al noroeste de Chañaral y a 44,1 kilómetros de profundidad.",
+   "publicado": "2026-12-26T12:18:01-03:00",
    "destacada": 0,
    "tipo": "hecho",
    "fuentes": [
     {
      "medio": "Cooperativa",
      "nota": "",
-     "url": "https://www.cooperativa.cl/noticias/pais/educacion/profesores/pese-a-la-vocacion-un-tercio-de-los-profesores-dejaria-las-clases/2026-12-25/121855.html"
+     "url": "https://www.cooperativa.cl/noticias/pais/sismos/sismo-de-mediana-intensidad-se-percibio-en-la-region-de-atacama/2026-12-26/121801.html"
     }
    ]
   },
   {
-   "id": "cl-bronces-2019",
-   "seccion": "chile",
-   "titular": "Documentos revelan derrame de Anglo American al río Colina en 2019",
-   "resumen": "Documentos internos de Anglo American revelan que el 1 de enero de 2019 se derramaron 408.000 litros de agua con carga química al río Colina, según Cooperativa. El episodio se reporta en medio de la crisis actual del Mapocho.",
-   "publicado": "2026-12-24T21:29:00-03:00",
-   "destacada": 0,
-   "tipo": "hecho",
-   "fuentes": [
-    {
-     "medio": "Cooperativa",
-     "nota": "",
-     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/documentos-internos-revelan-desconocido-derrame-de-anglo-american-en-el/2026-12-24/212900.html"
-    }
-   ]
-  },
-  {
-   "id": "cl-tocopilla-alerta",
-   "seccion": "chile",
-   "titular": "Alerta amarilla en Tocopilla: evacúan a 250 personas",
-   "resumen": "La activación de la quebrada El Limón obligó a evacuar de forma preventiva a 250 personas en Tocopilla, bajo alerta amarilla de Senapred. BioBioChile reportó además la interrupción de la Ruta 1 por desprendimiento de material.",
-   "publicado": "2026-12-25T10:50:00-03:00",
-   "destacada": 0,
-   "tipo": "hecho",
-   "fuentes": [
-    {
-     "medio": "Cooperativa",
-     "nota": "La alerta SAE se emitió cerca de las 3:18 horas.",
-     "url": "https://www.cooperativa.cl/noticias/pais/region-de-antofagasta/alerta-amarilla-en-tocopilla-activacion-de-quebrada-provoco-la/2026-12-25/103823.html"
-    },
-    {
-     "medio": "BioBioChile",
-     "nota": "Un desprendimiento interrumpió la Ruta 1 a la altu",
-     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-antofagasta/2026/12/25/tocopilla-en-alerta-amarilla-por-lluvias-reportan-250-personas-evacuadas-y-una-ruta-interrumpida.shtml"
-    }
-   ]
-  },
-  {
-   "id": "mu-finlandia-misil",
+   "id": "mu-ucrania-tregua",
    "seccion": "mundo",
-   "titular": "Finlandia afirma que derribó un misil ruso en su espacio aéreo",
-   "resumen": "El Gobierno de Finlandia afirmó que el objeto derribado el miércoles en su espacio aéreo era un misil ruso. Helsinki convocó al embajador ruso y sostiene que el suceso no fue un acto deliberado contra su territorio.",
-   "publicado": "2026-12-25T10:45:59-03:00",
+   "titular": "Rusia reanuda bombardeos sobre Ucrania tras la tregua de Navidad",
+   "resumen": "Al menos cuatro personas murieron en ataques sobre Kiev, Zaporiyia y Donetsk, informó El País. Los bombardeos se reanudaron tras concluir la primera fase de la tregua navideña.",
+   "publicado": "2026-12-26T12:07:36-03:00",
    "destacada": 0,
    "tipo": "hecho",
    "fuentes": [
     {
      "medio": "El País América",
      "nota": "",
-     "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html"
+     "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html"
     }
    ]
   },
   {
-   "id": "mu-trump-cuba",
+   "id": "mu-ecuador-nino",
    "seccion": "mundo",
-   "titular": "Trump decidirá en semanas si hay acción militar en Cuba",
-   "resumen": "Donald Trump aseguró que decidirá en las próximas semanas si Estados Unidos necesita una acción militar en Cuba. El presidente afirmó que ocurrirá algo en la isla antes de que deje el cargo, en enero de 2029.",
-   "publicado": "2026-12-25T06:32:20-03:00",
-   "destacada": 0,
-   "tipo": "hecho",
-   "fuentes": [
-    {
-     "medio": "El País América",
-     "nota": "",
-     "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html"
-    }
-   ]
-  },
-  {
-   "id": "mu-ucrania-civiles",
-   "seccion": "mundo",
-   "titular": "Ucrania reporta 3.305 civiles muertos entre enero y noviembre",
-   "resumen": "Al menos 3.305 civiles ucranianos murieron entre enero y noviembre de 2026 por ataques atribuidos al Kremlin, según El País. Es la cifra anual más alta desde 2022, pese a una tregua navideña acordada con Rusia.",
-   "publicado": "2026-12-25T07:54:44-03:00",
-   "destacada": 0,
-   "tipo": "hecho",
-   "fuentes": [
-    {
-     "medio": "El País América",
-     "nota": "",
-     "url": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html"
-    }
-   ]
-  },
-  {
-   "id": "te-ciberataques-espana",
-   "seccion": "tecnologia",
-   "titular": "Ikea e Iberia se suman a ciberataques contra empresas en España",
-   "resumen": "Ikea e Iberia se sumaron a intrusiones que, según El País, han afectado en las últimas semanas a Endesa, Renfe, Aena, la Agencia Tributaria, Redsys, la DGT e Indra, entre otras empresas y organismos.",
-   "publicado": "2026-12-25T08:05:43-03:00",
-   "destacada": 0,
-   "tipo": "hecho",
-   "fuentes": [
-    {
-     "medio": "El País América",
-     "nota": "",
-     "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html"
-    }
-   ]
-  },
-  {
-   "id": "te-anacron-backdoor",
-   "seccion": "tecnologia",
-   "titular": "Reportan una puerta trasera en anacron desde diciembre de 2025",
-   "resumen": "Un aviso en la lista oss-security reportó una puerta trasera en el código fuente de anacron, presente desde diciembre de 2025. El hallazgo circula entre desarrolladores por el riesgo para sistemas que usan ese programador de tareas.",
-   "publicado": "2026-12-24T16:48:05-03:00",
-   "destacada": 0,
-   "tipo": "hecho",
-   "fuentes": [
-    {
-     "medio": "Hacker News",
-     "nota": "",
-     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
-    }
-   ]
-  },
-  {
-   "id": "te-airdrop-tls",
-   "seccion": "tecnologia",
-   "titular": "Divulgan un ataque sin interacción contra AirDrop por un fallo TLS",
-   "resumen": "Investigadores divulgaron una cadena de ataque sin interacción contra AirDrop, atribuida a un fallo de TLS, según un reporte publicado el 24 de diciembre. La falla permitiría afectar un dispositivo sin que el usuario abra un archivo.",
-   "publicado": "2026-12-24T18:42:31-03:00",
-   "destacada": 0,
-   "tipo": "hecho",
-   "fuentes": [
-    {
-     "medio": "Hacker News",
-     "nota": "",
-     "url": "https://calif.io/research/airdrop"
-    }
-   ]
-  },
-  {
-   "id": "te-discord-xbox-rust",
-   "seccion": "tecnologia",
-   "titular": "Discord y Xbox reescriben aplicaciones en Rust ante escasez de RAM",
-   "resumen": "Discord y Xbox reescribieron aplicaciones de escritorio en Rust, en medio de una escasez de memoria RAM. Xbox informó que el inicio en una ROG Ally X bajó de 10,7 a 1,7 segundos en la versión nueva.",
-   "publicado": "2026-12-25T09:30:25-03:00",
-   "destacada": 0,
-   "tipo": "hecho",
-   "fuentes": [
-    {
-     "medio": "Xataka",
-     "nota": "",
-     "url": "https://www.xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa"
-    }
-   ]
-  },
-  {
-   "id": "te-vw-china",
-   "seccion": "tecnologia",
-   "titular": "Volkswagen anota pérdida de US$ 6.500 millones y presión en China",
-   "resumen": "Volkswagen registró una pérdida trimestral de US$ 6.500 millones y enfrenta presión de la competencia de autos eléctricos en China, según The Verge. El medio describe el caso como una advertencia para otros fabricantes occidentales.",
-   "publicado": "2026-12-25T09:00:00-03:00",
-   "destacada": 0,
-   "tipo": "hecho",
-   "fuentes": [
-    {
-     "medio": "The Verge",
-     "nota": "",
-     "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
-    }
-   ]
-  },
-  {
-   "id": "te-ia-abogados",
-   "seccion": "tecnologia",
-   "titular": "Abogados en España reducen trámites de horas a minutos con IA",
-   "resumen": "Despachos de abogados en España incorporaron herramientas de IA para redactar escritos y trámites. Un profesional citado por Xataka dijo que un burofax, que antes tomaba horas, ahora le toma cinco minutos.",
-   "publicado": "2026-12-25T07:00:27-03:00",
-   "destacada": 0,
-   "tipo": "hecho",
-   "fuentes": [
-    {
-     "medio": "Xataka",
-     "nota": "",
-     "url": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas"
-    }
-   ]
-  },
-  {
-   "id": "pr-slop-maquinaria",
-   "seccion": "producto",
-   "titular": "Cutler analiza cómo creció la maquinaria del contenido de baja calidad",
-   "resumen": "John Cutler publica un ensayo sobre cómo la maquinaria de contenido de baja calidad se actualizó con las herramientas actuales. El texto parte de la idea de que ese tipo de contenido siempre existió.",
-   "publicado": "2026-12-23T18:31:13-03:00",
-   "destacada": 0,
-   "tipo": "analisis",
-   "fuentes": [
-    {
-     "medio": "The Beautiful Mess",
-     "nota": "",
-     "url": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten"
-    }
-   ]
-  },
-  {
-   "id": "pr-contexto-producto",
-   "seccion": "producto",
-   "titular": "Cutler insiste en el contexto como problema del trabajo de producto",
-   "resumen": "John Cutler argumenta, en un ensayo del 19 de diciembre, que el contexto sigue siendo la pieza que más falta en el trabajo de producto. El texto no presenta resultados de un estudio, sino una reflexión del autor.",
-   "publicado": "2026-12-19T14:37:54-03:00",
-   "destacada": 0,
-   "tipo": "analisis",
-   "fuentes": [
-    {
-     "medio": "The Beautiful Mess",
-     "nota": "",
-     "url": "https://cutlefish.substack.com/p/tbm-457-context-context-context"
-    }
-   ]
-  },
-  {
-   "id": "fi-canada-efectivo",
-   "seccion": "fintech",
-   "titular": "Bancos de Canadá buscan calmar el temor a quedarse sin efectivo",
-   "resumen": "Bancos canadienses intentan calmar la preocupación por escasez de efectivo después de que Ottawa recomendara tener billetes ante un posible ciberataque a la banca en línea, según BBC. Algunos usuarios reportaron problemas para retirar dinero.",
-   "publicado": "2026-12-24T20:59:07-03:00",
+   "titular": "Lluvias ligadas a El Niño dejan al menos 17 muertos en Esmeraldas, Ecuador",
+   "resumen": "Al menos 17 personas murieron en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño. Según la BBC, expertos describen este episodio como el más fuerte desde el inicio de los registros modernos.",
+   "publicado": "2026-12-26T09:06:51-03:00",
    "destacada": 0,
    "tipo": "hecho",
    "fuentes": [
     {
      "medio": "BBC Mundo",
      "nota": "",
-     "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "id": "fi-bybit-latam",
-   "seccion": "fintech",
-   "titular": "Bybit Pay permite pagar cuentas con cripto en parte de Latinoamérica",
-   "resumen": "Bybit Pay habilitó el pago de cuentas cotidianas con saldo en cripto para usuarios elegibles en mercados seleccionados de Latinoamérica, según Finextra. La empresa dice tener más de 90 millones de usuarios en el mundo.",
-   "publicado": "2026-12-23T06:00:00-03:00",
+   "id": "mu-ormuz-petroleros",
+   "seccion": "mundo",
+   "titular": "Irán afirma que seis petroleros chocaron con minas en el estrecho de Ormuz",
+   "resumen": "Las Fuerzas Armadas de Irán afirmaron que seis petroleros chocaron el viernes con minas en el estrecho de Ormuz y sufrieron explosiones e incendios. EFE no pudo verificar esa versión, según BioBioChile.",
+   "publicado": "2026-12-26T08:00:00-03:00",
    "destacada": 0,
    "tipo": "hecho",
    "fuentes": [
     {
-     "medio": "Finextra",
-     "nota": "",
-     "url": "https://www.finextra.com/pressarticle/112012/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets?utm_medium=rssfinextra&utm_source=finextrafeed"
+     "medio": "BioBioChile",
+     "nota": "UKMTO contabiliza 225 incidentes marítimos en la r",
+     "url": "https://www.biobiochile.cl/noticias/internacional/mediooriente/2026/12/26/iran-afirma-que-seis-petroleros-chocaron-contra-minas-en-el-estrecho-de-ormuz.shtml"
     }
    ]
   },
   {
-   "id": "fi-kapital-deuda",
-   "seccion": "fintech",
-   "titular": "Kapital cierra deuda de US$ 80 millones con Fasanara Capital",
-   "resumen": "La fintech mexicana Kapital cerró un financiamiento de deuda por US$ 80 millones con Fasanara Capital, a través de su filial en Colombia, según LatamList. La compañía fue fundada en 2020.",
-   "publicado": "2026-12-22T16:57:54-03:00",
+   "id": "te-iberia-ikea",
+   "seccion": "tecnologia",
+   "titular": "Iberia e Ikea informan incidentes que dejan expuestos datos de clientes",
+   "resumen": "Ikea informó un incidente en el sistema de reseñas de su proveedor Yotpo, e Iberia avisó a algunos clientes de un acceso no autorizado. Xataka señala que ambos casos dejan datos de clientes expuestos.",
+   "publicado": "2026-12-26T04:33:00-03:00",
    "destacada": 0,
    "tipo": "hecho",
    "fuentes": [
     {
-     "medio": "LatamList",
+     "medio": "Xataka",
      "nota": "",
-     "url": "https://latamlist.com/kapital-secures-80m-in-debt-financing-from-fasanara-capital/"
+     "url": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes"
     }
    ]
   },
   {
-   "id": "fi-kakao-stablecoin",
-   "seccion": "fintech",
-   "titular": "Kakao Pay explora una stablecoin en wones junto a Coinbase",
-   "resumen": "Kakao Pay se asoció con el exchange Coinbase para desarrollar una stablecoin respaldada en wones surcoreanos, según Reuters citado por Finextra.",
-   "publicado": "2026-12-23T13:23:00-03:00",
+   "id": "te-windows-nvme",
+   "seccion": "tecnologia",
+   "titular": "Windows 11 prepara un driver NVMe nativo con hasta 65% más de velocidad",
+   "resumen": "Microsoft prepara un driver NVMe nativo para Windows 11 que, según Xataka, alcanzaría hasta un 65% más de velocidad. En Windows Server, la compatibilidad nativa redujo el uso de CPU hasta un 47% y mejoró lecturas aleatorias hasta un 78%.",
+   "publicado": "2026-12-26T05:43:03-03:00",
    "destacada": 0,
    "tipo": "hecho",
    "fuentes": [
     {
-     "medio": "Finextra",
+     "medio": "Xataka",
      "nota": "",
-     "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed"
+     "url": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad"
     }
    ]
   },
   {
-   "id": "fi-getnet-iphone",
-   "seccion": "fintech",
-   "titular": "Getnet ofrece Tap to Pay en iPhone a comercios de España",
-   "resumen": "Getnet, la plataforma de pagos del grupo Santander, habilitó Tap to Pay en iPhone para que sus comercios en España acepten pagos sin contacto, según Finextra. El anuncio es del 24 de diciembre.",
-   "publicado": "2026-12-24T06:00:00-03:00",
+   "id": "te-datacenters-barcelona",
+   "seccion": "tecnologia",
+   "titular": "Barcelona frena un año los centros de datos mientras Aragón sigue recibiéndolos",
+   "resumen": "Barcelona no autorizará nuevos centros de datos durante un año, mientras define dónde pueden instalarse, según Xataka. Aragón, en cambio, sigue concentrando este tipo de proyectos.",
+   "publicado": "2026-12-26T10:30:27-03:00",
    "destacada": 0,
    "tipo": "hecho",
    "fuentes": [
     {
-     "medio": "Finextra",
+     "medio": "Xataka",
      "nota": "",
-     "url": "https://www.finextra.com/pressarticle/112014/santanders-getnet-offers-tap-to-pay-on-iphone-in-spain?utm_medium=rssfinextra&utm_source=finextrafeed"
+     "url": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben"
+    }
+   ]
+  },
+  {
+   "id": "te-unicornios-europa",
+   "seccion": "tecnologia",
+   "titular": "Europa sumó 57 nuevos unicornios en 2026",
+   "resumen": "Europa sumó 57 nuevos unicornios en 2026, más de uno por semana, según un recuento de TechCrunch.",
+   "publicado": "2026-12-25T20:45:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+    }
+   ]
+  },
+  {
+   "id": "te-esa-gateway",
+   "seccion": "tecnologia",
+   "titular": "La ESA cancela un módulo de Gateway y reubicará lo ya construido",
+   "resumen": "La ESA canceló uno de los módulos de la estación lunar Gateway y reubicará lo ya construido, según Xataka. La decisión sigue a la pausa de la NASA en ese proyecto del programa Artemis.",
+   "publicado": "2026-12-26T11:00:29-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Xataka",
+     "nota": "",
+     "url": "https://www.xataka.com/espacio/nasa-puso-pausa-su-estacion-lunar-europa-se-ha-cansado-esperar-esa-han-cancelado-uno-sus-modulos-reubicara-que-se-habia-construido"
+    }
+   ]
+  },
+  {
+   "id": "te-mineria-submarina",
+   "seccion": "tecnologia",
+   "titular": "EE.UU. certifica planes de una empresa para minar el fondo marino",
+   "resumen": "La administración de Trump certificó los planes de una empresa para extraer minerales del fondo marino, según The Verge. La compañía sostiene que el Congreso le dio luz verde; demócratas y otros países criticaron el paso.",
+   "publicado": "2026-12-26T10:00:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "The Verge",
+     "nota": "",
+     "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+    }
+   ]
+  },
+  {
+   "id": "pr-ia-telefono",
+   "seccion": "producto",
+   "titular": "Eva Ivars: un agente de IA al teléfono ya cuesta más que contratar",
+   "resumen": "Eva Ivars, CEO de Afflelou en España y Portugal, escribió que hoy sale más caro poner un agente de IA al teléfono que contratar a una persona. Afirmó que hay compañías que sacan personal y terminan pagando más.",
+   "publicado": "2026-12-26T07:00:29-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Xataka",
+     "nota": "",
+     "url": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona"
+    }
+   ]
+  },
+  {
+   "id": "pr-pace-quitting",
+   "seccion": "producto",
+   "titular": "Investigadores de IA renuncian al ritmo del desarrollo por temores de seguridad",
+   "resumen": "TechCrunch describe 2026 como el año en que investigadores de IA empezaron a dejar proyectos por el temor a que el desarrollo supere a la seguridad. Ese movimiento, según el medio, alimenta la presión por regulación de cara a 2027.",
+   "publicado": "2026-12-25T20:25:29-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "TechCrunch",
+     "nota": "",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    }
+   ]
+  },
+  {
+   "id": "pr-innovacion-europa",
+   "seccion": "producto",
+   "titular": "Europa produce ciencia, pero convierte pocas innovaciones en empresas",
+   "resumen": "Xataka recuerda que casi el 30% de los unicornios europeos nacidos entre 2008 y 2021 trasladó su actividad fuera del continente, según el informe Draghi de 2024. El medio contrasta la ciencia europea con la escasez de empresas que la escalan.",
+   "publicado": "2026-12-26T06:00:27-03:00",
+   "destacada": 0,
+   "tipo": "analisis",
+   "fuentes": [
+    {
+     "medio": "Xataka",
+     "nota": "",
+     "url": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas"
+    }
+   ]
+  },
+  {
+   "id": "fi-betano-apuestas",
+   "seccion": "fintech",
+   "titular": "Betano suspende operaciones en Chile y la ley bloquea pagos de apuestas sin permiso",
+   "resumen": "Betano suspendió sus operaciones en Chile el 24 de diciembre, tras la norma que impide a bancos y operadores de pago cursar apuestas online sin autorización legal. La publicidad en recintos y vestimenta deportiva queda restringida en tres meses.",
+   "publicado": "2026-12-24T16:15:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "nota": "",
+     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/betano-suspende-operaciones-en-chile-tras-nueva-arremetida-contra-casas-de-apuestas-ilegales.shtml"
+    },
+    {
+     "medio": "Chócale",
+     "nota": "Detalla que una licencia extranjera no habilita la",
+     "url": "https://chocale.cl/2026/12/casas-de-apuestas-ilegales-quedan-prohibidas-por-ley-y-bancos-deberan-bloquear-sus-pagos/"
+    }
+   ]
+  },
+  {
+   "id": "fi-mk4",
+   "seccion": "fintech",
+   "titular": "El Congreso despacha la reforma al mercado de capitales conocida como MK4",
+   "resumen": "El Congreso despachó la reforma MK4, con más de 30 medidas sobre vivienda, créditos e inversiones. El Estado aportará hasta 180 UF para el pie de la primera vivienda, y habrá un nuevo tope de interés para créditos de hasta 25 UF.",
+   "publicado": "2026-12-22T17:50:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "La Cámara ratificó los cambios del Senado por 106 ",
+     "url": "https://chocale.cl/2026/12/congreso-aprueba-mk4-reforma-al-mercado-de-capitales-queda-lista-para-ser-ley/"
+    }
+   ]
+  },
+  {
+   "id": "fi-cmf-mercado",
+   "seccion": "fintech",
+   "titular": "La CMF crea una dirección para el desarrollo del mercado financiero",
+   "resumen": "La nueva Dirección General de Desarrollo de Mercado empezó a operar el 21 de diciembre. Entre sus prioridades para 2027 está la implementación del Sistema de Finanzas Abiertas, según la CMF.",
+   "publicado": "2026-12-21T11:13:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "",
+     "url": "https://chocale.cl/2026/12/cmf-crea-nueva-direccion-general-de-desarrollo-de-mercado/"
+    }
+   ]
+  },
+  {
+   "id": "fi-khipu-more",
+   "seccion": "fintech",
+   "titular": "Khipu lanza un conector para que asistentes de IA usen datos financieros",
+   "resumen": "Khipu More permite que ChatGPT, Claude o Grok consulten, con permiso del usuario, datos de bancos, Previred y el SII. La fintech chilena lo libera en alfa, antes del Sistema de Finanzas Abiertas previsto para julio de 2027.",
+   "publicado": "2026-12-17T10:21:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "",
+     "url": "https://chocale.cl/2026/12/khipu-lanza-conector-para-que-la-ia-ordene-las-finanzas/"
+    }
+   ]
+  },
+  {
+   "id": "fi-tenpo-neobanco",
+   "seccion": "fintech",
+   "titular": "Tenpo comienza a operar como el primer neobanco de Chile",
+   "resumen": "Tenpo, del grupo Credicorp, inició operaciones como banco digital y ofrecerá cuenta corriente, tarjeta de crédito, créditos de consumo y depósitos a plazo en su aplicación. Sus más de 2,8 millones de clientes se incorporarán de forma gradual.",
+   "publicado": "2026-12-17T16:00:00-03:00",
+   "destacada": 0,
+   "tipo": "hecho",
+   "fuentes": [
+    {
+     "medio": "Chócale",
+     "nota": "La CMF le otorgó autorización de funcionamiento el",
+     "url": "https://chocale.cl/2026/12/tenpo-inicio-operaciones-como-el-primer-neobanco-del-pais/"
     }
    ]
   }
